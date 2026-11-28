@@ -1,5 +1,5 @@
 {
-  "total_matchs": 141,
+  "total_matchs": 144,
   "matchs": [
     {
       "id": 537408,
@@ -1996,6 +1996,48 @@
       "oracle_proba_dom": 47,
       "oracle_proba_ext": 53,
       "favori": "Chelsea",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560652,
+      "domicile": "Leeds United",
+      "exterieur": "Coventry City",
+      "score": "3-0",
+      "date": "2026-11-28",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 70,
+      "oracle_proba_ext": 30,
+      "favori": "Leeds United",
+      "forme_dom": "NDVVV",
+      "forme_ext": ""
+    },
+    {
+      "id": 560655,
+      "domicile": "Man United",
+      "exterieur": "Brentford",
+      "score": "0-4",
+      "date": "2026-11-28",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 30,
+      "oracle_proba_ext": 70,
+      "favori": "Brentford",
+      "forme_dom": "",
+      "forme_ext": "NVDVV"
+    },
+    {
+      "id": 560653,
+      "domicile": "Ipswich Town",
+      "exterieur": "Aston Villa",
+      "score": "2-2",
+      "date": "2026-11-28",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 49,
+      "oracle_proba_ext": 51,
+      "favori": "Aston Villa",
       "forme_dom": "",
       "forme_ext": ""
     }
