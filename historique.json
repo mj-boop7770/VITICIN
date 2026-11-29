@@ -1,5 +1,5 @@
 {
-  "total_matchs": 145,
+  "total_matchs": 150,
   "matchs": [
     {
       "id": 537408,
@@ -2052,6 +2052,76 @@
       "oracle_proba_dom": 49,
       "oracle_proba_ext": 51,
       "favori": "Liverpool",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560657,
+      "domicile": "Fulham",
+      "exterieur": "Bournemouth",
+      "score": "1-2",
+      "date": "2026-11-29",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 36,
+      "oracle_proba_ext": 64,
+      "favori": "Bournemouth",
+      "forme_dom": "VNNND",
+      "forme_ext": "VVVVV"
+    },
+    {
+      "id": 560659,
+      "domicile": "Brighton Hove",
+      "exterieur": "Newcastle",
+      "score": "0-1",
+      "date": "2026-11-29",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 55,
+      "oracle_proba_ext": 45,
+      "favori": "Brighton Hove",
+      "forme_dom": "DVVDD",
+      "forme_ext": "VDNNV"
+    },
+    {
+      "id": 560660,
+      "domicile": "Sunderland",
+      "exterieur": "Tottenham",
+      "score": "0-2",
+      "date": "2026-11-29",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 48,
+      "oracle_proba_ext": 52,
+      "favori": "Tottenham",
+      "forme_dom": "NDVND",
+      "forme_ext": ""
+    },
+    {
+      "id": 560661,
+      "domicile": "Crystal Palace",
+      "exterieur": "Hull City",
+      "score": "2-3",
+      "date": "2026-11-29",
+      "ligue": "Premier League",
+      "oracle_signal": "MOYEN",
+      "oracle_proba_dom": 41,
+      "oracle_proba_ext": 59,
+      "favori": "Hull City",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560654,
+      "domicile": "Arsenal",
+      "exterieur": "Man City",
+      "score": "2-2",
+      "date": "2026-11-29",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 53,
+      "oracle_proba_ext": 47,
+      "favori": "Arsenal",
       "forme_dom": "",
       "forme_ext": ""
     }
