@@ -1,5 +1,5 @@
 {
-  "total_matchs": 144,
+  "total_matchs": 145,
   "matchs": [
     {
       "id": 537408,
@@ -2040,7 +2040,21 @@
       "favori": "Aston Villa",
       "forme_dom": "",
       "forme_ext": ""
+    },
+    {
+      "id": 560656,
+      "domicile": "Everton",
+      "exterieur": "Liverpool",
+      "score": "1-1",
+      "date": "2026-11-29",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 49,
+      "oracle_proba_ext": 51,
+      "favori": "Liverpool",
+      "forme_dom": "",
+      "forme_ext": ""
     }
   ],
-  "derniere_maj": "2026-11-28"
+  "derniere_maj": "2026-11-29"
 }
