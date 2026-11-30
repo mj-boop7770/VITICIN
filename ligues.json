@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-11-29T23:34:12Z",
+  "mise_a_jour": "2026-11-30T17:56:34Z",
   "news_globales": [
     {
       "titre": "Grégory Christ, 44 ans, l’ancien joueur de Charleroi, est toujours footballeur en P2 : \"J’ai commencé à travailler pour la première fois à 42 ans\"",
@@ -20,7 +20,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 12°C ciel dégagé",
+      "meteo": "🌡️ 15°C couvert",
       "classement": [],
       "buteurs": [
         {
@@ -114,7 +114,7 @@
             "proba_favori": 54
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 12°C ciel dégagé",
+          "meteo": "🌡️ 15°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -147,7 +147,7 @@
             "proba_favori": 54
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 12°C ciel dégagé",
+          "meteo": "🌡️ 15°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -180,7 +180,7 @@
             "proba_favori": 54
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 12°C ciel dégagé",
+          "meteo": "🌡️ 15°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -213,7 +213,7 @@
             "proba_favori": 54
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 12°C ciel dégagé",
+          "meteo": "🌡️ 15°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -246,7 +246,7 @@
             "proba_favori": 54
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 12°C ciel dégagé",
+          "meteo": "🌡️ 15°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -256,7 +256,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 8°C peu nuageux",
+      "meteo": "🌡️ 12°C peu nuageux",
       "classement": [
         {
           "pos": 1,
@@ -651,7 +651,7 @@
             "proba_favori": 64
           },
           "analyse": "🎯 Bournemouth largement favori (64%) • 🔥 Fulham : VNNND (1 victoires) • 💪 Bournemouth : VVVVV (5 victoires) • ✅ Score : 1-2",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-11-29"
         },
@@ -684,7 +684,7 @@
             "proba_favori": 55
           },
           "analyse": "⚖️ Très serré entre Brighton Hove et Newcastle • 🔥 Brighton Hove : DVVDD (2 victoires) • 💪 Newcastle : VDNNV (2 victoires) • ✅ Score : 0-1",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-11-29"
         },
@@ -717,7 +717,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Sunderland et Tottenham • 🔥 Sunderland : NDVND (1 victoires) • ✅ Score : 0-2",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-11-29"
         },
@@ -750,7 +750,7 @@
             "proba_favori": 59
           },
           "analyse": "⚡ Hull City favori (59%) • ✅ Score : 2-3",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-11-29"
         },
@@ -783,7 +783,7 @@
             "proba_favori": 53
           },
           "analyse": "⚖️ Très serré entre Arsenal et Man City • ✅ Score : 2-2",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-11-29"
         },
@@ -816,7 +816,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Coventry City et Ipswich Town",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-01"
         },
@@ -849,7 +849,7 @@
             "proba_favori": 60
           },
           "analyse": "⚡ Liverpool favori (60%) • 💪 Sunderland : NDVND (1 victoires)",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-02"
         },
@@ -882,7 +882,7 @@
             "proba_favori": 57
           },
           "analyse": "⚡ Hull City favori (57%)",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-02"
         },
@@ -915,7 +915,7 @@
             "proba_favori": 63
           },
           "analyse": "🎯 Chelsea largement favori (63%)",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-02"
         },
@@ -948,7 +948,7 @@
             "proba_favori": 56
           },
           "analyse": "⚡ Man City favori (56%)",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-02"
         },
@@ -981,7 +981,7 @@
             "proba_favori": 50
           },
           "analyse": "⚖️ Très serré entre Aston Villa et Everton",
-          "meteo": "🌡️ 8°C peu nuageux",
+          "meteo": "🌡️ 12°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-02"
         }
@@ -991,7 +991,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 14°C pluie modérée",
+      "meteo": "🌡️ 12°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1000,7 +1000,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 6°C brume",
+      "meteo": "🌡️ 10°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1009,7 +1009,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 4°C brouillard",
+      "meteo": "🌡️ 6°C brouillard",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1018,7 +1018,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 8°C peu nuageux",
+      "meteo": "🌡️ 12°C peu nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
