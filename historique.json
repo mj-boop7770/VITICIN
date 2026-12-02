@@ -1,5 +1,5 @@
 {
-  "total_matchs": 150,
+  "total_matchs": 151,
   "matchs": [
     {
       "id": 537408,
@@ -2124,7 +2124,21 @@
       "favori": "Arsenal",
       "forme_dom": "",
       "forme_ext": ""
+    },
+    {
+      "id": 560668,
+      "domicile": "Coventry City",
+      "exterieur": "Ipswich Town",
+      "score": "2-0",
+      "date": "2026-12-01",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 55,
+      "oracle_proba_ext": 45,
+      "favori": "Coventry City",
+      "forme_dom": "",
+      "forme_ext": ""
     }
   ],
-  "derniere_maj": "2026-12-01"
+  "derniere_maj": "2026-12-02"
 }
