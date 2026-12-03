@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-02T14:44:47Z",
+  "mise_a_jour": "2026-12-03T19:11:07Z",
   "news_globales": [
     {
       "titre": "Grégory Christ, 44 ans, l’ancien joueur de Charleroi, est toujours footballeur en P2 : \"J’ai commencé à travailler pour la première fois à 42 ans\"",
@@ -20,7 +20,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 6°C ciel dégagé",
+      "meteo": "🌡️ 13°C ciel dégagé",
       "classement": [
         {
           "pos": 1,
@@ -743,68 +743,7 @@
           "msg_elim": "Mathématiquement éliminé"
         }
       ],
-      "buteurs": [
-        {
-          "joueur": "Kylian Mbappé",
-          "equipe": "France",
-          "buts": 10,
-          "passes": 4
-        },
-        {
-          "joueur": "Lionel Messi",
-          "equipe": "Argentina",
-          "buts": 8,
-          "passes": 4
-        },
-        {
-          "joueur": "Erling Haaland",
-          "equipe": "Norway",
-          "buts": 7,
-          "passes": 0
-        },
-        {
-          "joueur": "Jude Bellingham",
-          "equipe": "England",
-          "buts": 7,
-          "passes": 1
-        },
-        {
-          "joueur": "Harry Kane",
-          "equipe": "England",
-          "buts": 6,
-          "passes": 1
-        },
-        {
-          "joueur": "Ousmane Dembélé",
-          "equipe": "France",
-          "buts": 6,
-          "passes": 2
-        },
-        {
-          "joueur": "Mikel Oyarzabal",
-          "equipe": "Spain",
-          "buts": 5,
-          "passes": 1
-        },
-        {
-          "joueur": "Julián Quiñones",
-          "equipe": "Mexico",
-          "buts": 4,
-          "passes": 1
-        },
-        {
-          "joueur": "Vinicius Junior",
-          "equipe": "Brazil",
-          "buts": 4,
-          "passes": 1
-        },
-        {
-          "joueur": "Ismaïla Sarr",
-          "equipe": "Senegal",
-          "buts": 4,
-          "passes": 1
-        }
-      ],
+      "buteurs": [],
       "matchs": [
         {
           "id": 537386,
@@ -835,7 +774,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 6°C ciel dégagé",
+          "meteo": "🌡️ 13°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -868,7 +807,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 6°C ciel dégagé",
+          "meteo": "🌡️ 13°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -901,7 +840,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 6°C ciel dégagé",
+          "meteo": "🌡️ 13°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -934,7 +873,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 6°C ciel dégagé",
+          "meteo": "🌡️ 13°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -967,7 +906,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 6°C ciel dégagé",
+          "meteo": "🌡️ 13°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -977,19 +916,19 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 13°C pluie modérée",
+      "meteo": "🌡️ 11°C couvert",
       "classement": [
         {
           "pos": 1,
           "equipe": "Arsenal",
           "team_id": 57,
-          "pts": 29,
-          "j": 12,
+          "pts": 30,
+          "j": 13,
           "g": 9,
-          "n": 2,
+          "n": 3,
           "p": 1,
-          "bp": 19,
-          "bc": 9,
+          "bp": 20,
+          "bc": 10,
           "groupe": "Matchday",
           "elim": false,
           "msg_elim": ""
@@ -998,12 +937,12 @@
           "pos": 2,
           "equipe": "Man City",
           "team_id": 65,
-          "pts": 23,
-          "j": 12,
-          "g": 7,
+          "pts": 26,
+          "j": 13,
+          "g": 8,
           "n": 2,
           "p": 3,
-          "bp": 24,
+          "bp": 26,
           "bc": 16,
           "groupe": "Matchday",
           "elim": false,
@@ -1011,12 +950,27 @@
         },
         {
           "pos": 3,
+          "equipe": "Liverpool",
+          "team_id": 64,
+          "pts": 25,
+          "j": 13,
+          "g": 7,
+          "n": 4,
+          "p": 2,
+          "bp": 21,
+          "bc": 12,
+          "groupe": "Matchday",
+          "elim": true,
+          "msg_elim": "Mathématiquement éliminé"
+        },
+        {
+          "pos": 4,
           "equipe": "Brighton Hove",
           "team_id": 397,
-          "pts": 22,
-          "j": 12,
+          "pts": 23,
+          "j": 13,
           "g": 7,
-          "n": 1,
+          "n": 2,
           "p": 4,
           "bp": 26,
           "bc": 10,
@@ -1025,28 +979,13 @@
           "msg_elim": "Mathématiquement éliminé"
         },
         {
-          "pos": 4,
-          "equipe": "Liverpool",
-          "team_id": 64,
-          "pts": 22,
-          "j": 12,
-          "g": 6,
-          "n": 4,
-          "p": 2,
-          "bp": 19,
-          "bc": 11,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
           "pos": 5,
           "equipe": "Bournemouth",
           "team_id": 1044,
-          "pts": 21,
-          "j": 12,
+          "pts": 22,
+          "j": 13,
           "g": 6,
-          "n": 3,
+          "n": 4,
           "p": 3,
           "bp": 20,
           "bc": 15,
@@ -1058,13 +997,13 @@
           "pos": 6,
           "equipe": "Brentford",
           "team_id": 402,
-          "pts": 20,
-          "j": 12,
+          "pts": 21,
+          "j": 13,
           "g": 5,
-          "n": 5,
+          "n": 6,
           "p": 2,
-          "bp": 24,
-          "bc": 11,
+          "bp": 25,
+          "bc": 12,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
@@ -1074,18 +1013,63 @@
           "equipe": "Leeds United",
           "team_id": 341,
           "pts": 20,
-          "j": 12,
+          "j": 13,
           "g": 5,
           "n": 5,
-          "p": 2,
+          "p": 3,
           "bp": 17,
-          "bc": 9,
+          "bc": 11,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
         },
         {
           "pos": 8,
+          "equipe": "Chelsea",
+          "team_id": 61,
+          "pts": 19,
+          "j": 13,
+          "g": 6,
+          "n": 1,
+          "p": 6,
+          "bp": 24,
+          "bc": 24,
+          "groupe": "Matchday",
+          "elim": true,
+          "msg_elim": "Mathématiquement éliminé"
+        },
+        {
+          "pos": 9,
+          "equipe": "Newcastle",
+          "team_id": 67,
+          "pts": 19,
+          "j": 13,
+          "g": 5,
+          "n": 4,
+          "p": 4,
+          "bp": 18,
+          "bc": 19,
+          "groupe": "Matchday",
+          "elim": true,
+          "msg_elim": "Mathématiquement éliminé"
+        },
+        {
+          "pos": 10,
+          "equipe": "Hull City",
+          "team_id": 322,
+          "pts": 18,
+          "j": 13,
+          "g": 4,
+          "n": 6,
+          "p": 3,
+          "bp": 17,
+          "bc": 14,
+          "groupe": "Matchday",
+          "elim": true,
+          "msg_elim": "Mathématiquement éliminé"
+        },
+        {
+          "pos": 11,
           "equipe": "Tottenham",
           "team_id": 73,
           "pts": 18,
@@ -1100,76 +1084,31 @@
           "msg_elim": "Mathématiquement éliminé"
         },
         {
-          "pos": 9,
-          "equipe": "Hull City",
-          "team_id": 322,
-          "pts": 17,
-          "j": 12,
-          "g": 4,
-          "n": 5,
-          "p": 3,
-          "bp": 16,
-          "bc": 13,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 10,
-          "equipe": "Everton",
-          "team_id": 62,
-          "pts": 17,
-          "j": 12,
-          "g": 4,
-          "n": 5,
-          "p": 3,
-          "bp": 13,
-          "bc": 15,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 11,
-          "equipe": "Chelsea",
-          "team_id": 61,
-          "pts": 16,
-          "j": 12,
-          "g": 5,
-          "n": 1,
-          "p": 6,
-          "bp": 22,
-          "bc": 23,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
           "pos": 12,
-          "equipe": "Newcastle",
-          "team_id": 67,
-          "pts": 16,
-          "j": 12,
+          "equipe": "Aston Villa",
+          "team_id": 58,
+          "pts": 18,
+          "j": 13,
           "g": 4,
-          "n": 4,
-          "p": 4,
-          "bp": 16,
-          "bc": 18,
+          "n": 6,
+          "p": 3,
+          "bp": 18,
+          "bc": 20,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
         },
         {
           "pos": 13,
-          "equipe": "Aston Villa",
-          "team_id": 58,
-          "pts": 15,
-          "j": 12,
-          "g": 3,
-          "n": 6,
-          "p": 3,
-          "bp": 16,
-          "bc": 19,
+          "equipe": "Everton",
+          "team_id": 62,
+          "pts": 17,
+          "j": 13,
+          "g": 4,
+          "n": 5,
+          "p": 4,
+          "bp": 14,
+          "bc": 17,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
@@ -1193,13 +1132,13 @@
           "pos": 15,
           "equipe": "Nottingham",
           "team_id": 351,
-          "pts": 12,
-          "j": 12,
+          "pts": 13,
+          "j": 13,
           "g": 3,
-          "n": 3,
+          "n": 4,
           "p": 6,
-          "bp": 12,
-          "bc": 17,
+          "bp": 13,
+          "bc": 18,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
@@ -1239,12 +1178,12 @@
           "equipe": "Sunderland",
           "team_id": 71,
           "pts": 9,
-          "j": 12,
+          "j": 13,
           "g": 2,
           "n": 3,
-          "p": 7,
-          "bp": 8,
-          "bc": 19,
+          "p": 8,
+          "bp": 9,
+          "bc": 21,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
@@ -1254,12 +1193,12 @@
           "equipe": "Man United",
           "team_id": 66,
           "pts": 8,
-          "j": 12,
+          "j": 13,
           "g": 1,
           "n": 5,
-          "p": 6,
-          "bp": 14,
-          "bc": 27,
+          "p": 7,
+          "bp": 15,
+          "bc": 29,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
@@ -1269,12 +1208,12 @@
           "equipe": "Crystal Palace",
           "team_id": 354,
           "pts": 7,
-          "j": 12,
+          "j": 13,
           "g": 2,
           "n": 1,
-          "p": 9,
-          "bp": 14,
-          "bc": 30,
+          "p": 10,
+          "bp": 15,
+          "bc": 32,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
@@ -1284,7 +1223,7 @@
         {
           "joueur": "Erling Haaland",
           "equipe": "Man City",
-          "buts": 10,
+          "buts": 11,
           "passes": 0
         },
         {
@@ -1297,13 +1236,19 @@
           "joueur": "Thierno Barry",
           "equipe": "Everton",
           "buts": 6,
-          "passes": 1
+          "passes": 2
         },
         {
           "joueur": "Marcus Tavernier",
           "equipe": "Bournemouth",
           "buts": 6,
           "passes": 1
+        },
+        {
+          "joueur": "Harvey Barnes",
+          "equipe": "Newcastle",
+          "buts": 6,
+          "passes": 2
         },
         {
           "joueur": "Nicolas Jackson",
@@ -1318,6 +1263,12 @@
           "passes": 5
         },
         {
+          "joueur": "Oliver McBurnie",
+          "equipe": "Hull City",
+          "buts": 6,
+          "passes": 3
+        },
+        {
           "joueur": "João Pedro",
           "equipe": "Chelsea",
           "buts": 5,
@@ -1328,99 +1279,87 @@
           "equipe": "Chelsea",
           "buts": 5,
           "passes": 2
-        },
-        {
-          "joueur": "Rayan Cherki",
-          "equipe": "Man City",
-          "buts": 5,
-          "passes": 2
-        },
-        {
-          "joueur": "Dominic Calvert-Lewin",
-          "equipe": "Leeds United",
-          "buts": 5,
-          "passes": 2
         }
       ],
       "matchs": [
         {
-          "id": 560659,
-          "domicile": "Brighton Hove",
-          "exterieur": "Newcastle",
-          "heure": "2026-11-29T14:05:00Z",
-          "score": "0-1",
+          "id": 560669,
+          "domicile": "Man City",
+          "exterieur": "Leeds United",
+          "heure": "2026-12-02T19:30:00Z",
+          "score": "2-0",
           "statut": "FINISHED",
           "groupe": "",
           "stats_dom": {
-            "forme": "DVVDD",
-            "buts_pour": 3,
-            "buts_contre": 5,
-            "matchs": 5
-          },
-          "stats_ext": {
-            "forme": "VDNNV",
-            "buts_pour": 6,
-            "buts_contre": 4,
-            "matchs": 5
-          },
-          "oracle": {
-            "proba_dom": 55,
-            "proba_nul": 5,
-            "proba_ext": 45,
-            "signal": "RISQUÉ",
-            "favori": "Brighton Hove",
-            "proba_favori": 55
-          },
-          "analyse": "⚖️ Très serré entre Brighton Hove et Newcastle • 🔥 Brighton Hove : DVVDD (2 victoires) • 💪 Newcastle : VDNNV (2 victoires) • ✅ Score : 0-1",
-          "meteo": "🌡️ 13°C pluie modérée",
-          "ligue": "Premier League",
-          "date": "2026-11-29"
-        },
-        {
-          "id": 560660,
-          "domicile": "Sunderland",
-          "exterieur": "Tottenham",
-          "heure": "2026-11-29T14:05:00Z",
-          "score": "0-2",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "NDVND",
-            "buts_pour": 2,
-            "buts_contre": 5,
-            "matchs": 5
-          },
-          "stats_ext": {
-            "forme": "VVDVV",
+            "forme": "DNNNV",
             "buts_pour": 8,
-            "buts_contre": 1,
+            "buts_contre": 8,
+            "matchs": 5
+          },
+          "stats_ext": {
+            "forme": "DVVVD",
+            "buts_pour": 8,
+            "buts_contre": 5,
             "matchs": 5
           },
           "oracle": {
-            "proba_dom": 36,
+            "proba_dom": 52,
             "proba_nul": 5,
-            "proba_ext": 64,
-            "signal": "FORT",
-            "favori": "Tottenham",
-            "proba_favori": 64
+            "proba_ext": 48,
+            "signal": "RISQUÉ",
+            "favori": "Man City",
+            "proba_favori": 52
           },
-          "analyse": "🎯 Tottenham largement favori (64%) • 🔥 Sunderland : NDVND (1 victoires) • 💪 Tottenham : VVDVV (4 victoires) • ✅ Score : 0-2",
-          "meteo": "🌡️ 13°C pluie modérée",
+          "analyse": "⚖️ Très serré entre Man City et Leeds United • 🔥 Man City : DNNNV (1 victoires) • 💪 Leeds United : DVVVD (3 victoires) • ✅ Score : 2-0",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
-          "date": "2026-11-29"
+          "date": "2026-12-02"
         },
         {
-          "id": 560661,
-          "domicile": "Crystal Palace",
-          "exterieur": "Hull City",
-          "heure": "2026-11-29T14:05:00Z",
-          "score": "2-3",
+          "id": 560666,
+          "domicile": "Aston Villa",
+          "exterieur": "Everton",
+          "heure": "2026-12-02T20:15:00Z",
+          "score": "2-1",
           "statut": "FINISHED",
           "groupe": "",
           "stats_dom": {
-            "forme": "DDDDD",
-            "buts_pour": 5,
-            "buts_contre": 13,
+            "forme": "NNDNV",
+            "buts_pour": 8,
+            "buts_contre": 8,
+            "matchs": 5
+          },
+          "stats_ext": {
+            "forme": "VVDND",
+            "buts_pour": 6,
+            "buts_contre": 8,
+            "matchs": 5
+          },
+          "oracle": {
+            "proba_dom": 53,
+            "proba_nul": 5,
+            "proba_ext": 47,
+            "signal": "RISQUÉ",
+            "favori": "Aston Villa",
+            "proba_favori": 53
+          },
+          "analyse": "⚖️ Très serré entre Aston Villa et Everton • 🔥 Aston Villa : NNDNV (1 victoires) • 💪 Everton : VVDND (2 victoires) • ✅ Score : 2-1",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Premier League",
+          "date": "2026-12-02"
+        },
+        {
+          "id": 560667,
+          "domicile": "Brentford",
+          "exterieur": "Arsenal",
+          "heure": "2026-12-02T20:15:00Z",
+          "score": "1-1",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "VDVVN",
+            "buts_pour": 11,
+            "buts_contre": 3,
             "matchs": 5
           },
           "stats_ext": {
@@ -1430,23 +1369,688 @@
             "matchs": 0
           },
           "oracle": {
-            "proba_dom": 40,
+            "proba_dom": 58,
             "proba_nul": 5,
-            "proba_ext": 60,
+            "proba_ext": 42,
             "signal": "MOYEN",
-            "favori": "Hull City",
-            "proba_favori": 60
+            "favori": "Brentford",
+            "proba_favori": 58
           },
-          "analyse": "⚡ Hull City favori (60%) • 🔥 Crystal Palace : DDDDD (0 victoires) • ✅ Score : 2-3",
-          "meteo": "🌡️ 13°C pluie modérée",
+          "analyse": "⚡ Brentford favori (58%) • 🔥 Brentford : VDVVN (3 victoires) • ✅ Score : 1-1",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
+          "date": "2026-12-02"
+        },
+        {
+          "id": 560670,
+          "domicile": "Newcastle",
+          "exterieur": "Man United",
+          "heure": "2026-12-02T20:15:00Z",
+          "score": "2-1",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 63,
+            "proba_nul": 5,
+            "proba_ext": 37,
+            "signal": "FORT",
+            "favori": "Newcastle",
+            "proba_favori": 63
+          },
+          "analyse": "🎯 Newcastle largement favori (63%) • ✅ Score : 2-1",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Premier League",
+          "date": "2026-12-02"
+        },
+        {
+          "id": 560671,
+          "domicile": "Bournemouth",
+          "exterieur": "Brighton Hove",
+          "heure": "2026-12-02T20:15:00Z",
+          "score": "0-0",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "VVVVN",
+            "buts_pour": 8,
+            "buts_contre": 2,
+            "matchs": 5
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 61,
+            "proba_nul": 5,
+            "proba_ext": 39,
+            "signal": "FORT",
+            "favori": "Bournemouth",
+            "proba_favori": 61
+          },
+          "analyse": "🎯 Bournemouth largement favori (61%) • 🔥 Bournemouth : VVVVN (4 victoires) • ✅ Score : 0-0",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Premier League",
+          "date": "2026-12-02"
+        },
+        {
+          "id": 560662,
+          "domicile": "Tottenham",
+          "exterieur": "Fulham",
+          "heure": "2026-12-03T20:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 59,
+            "proba_nul": 5,
+            "proba_ext": 41,
+            "signal": "MOYEN",
+            "favori": "Tottenham",
+            "proba_favori": 59
+          },
+          "analyse": "⚡ Tottenham favori (59%)",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Premier League",
+          "date": "2026-12-03"
+        },
+        {
+          "id": 560676,
+          "domicile": "Chelsea",
+          "exterieur": "Liverpool",
+          "heure": "2026-12-05T12:30:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "VDDDV",
+            "buts_pour": 7,
+            "buts_contre": 9,
+            "matchs": 5
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Chelsea",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Chelsea et Liverpool • 🔥 Chelsea : VDDDV (2 victoires)",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Premier League",
+          "date": "2026-12-05"
+        },
+        {
+          "id": 560673,
+          "domicile": "Man United",
+          "exterieur": "Coventry City",
+          "heure": "2026-12-05T15:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 47,
+            "proba_nul": 5,
+            "proba_ext": 53,
+            "signal": "RISQUÉ",
+            "favori": "Coventry City",
+            "proba_favori": 53
+          },
+          "analyse": "⚖️ Très serré entre Man United et Coventry City",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Premier League",
+          "date": "2026-12-05"
+        },
+        {
+          "id": 560674,
+          "domicile": "Leeds United",
+          "exterieur": "Ipswich Town",
+          "heure": "2026-12-05T15:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "DVVVD",
+            "buts_pour": 8,
+            "buts_contre": 5,
+            "matchs": 5
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 69,
+            "proba_nul": 5,
+            "proba_ext": 31,
+            "signal": "FORT",
+            "favori": "Leeds United",
+            "proba_favori": 69
+          },
+          "analyse": "🎯 Leeds United largement favori (69%) • 🔥 Leeds United : DVVVD (3 victoires)",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Premier League",
+          "date": "2026-12-05"
+        },
+        {
+          "id": 560678,
+          "domicile": "Bournemouth",
+          "exterieur": "Hull City",
+          "heure": "2026-12-05T15:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "VVVVN",
+            "buts_pour": 8,
+            "buts_contre": 2,
+            "matchs": 5
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 66,
+            "proba_nul": 5,
+            "proba_ext": 34,
+            "signal": "FORT",
+            "favori": "Bournemouth",
+            "proba_favori": 66
+          },
+          "analyse": "🎯 Bournemouth largement favori (66%) • 🔥 Bournemouth : VVVVN (4 victoires)",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Premier League",
+          "date": "2026-12-05"
+        },
+        {
+          "id": 560679,
+          "domicile": "Aston Villa",
+          "exterieur": "Crystal Palace",
+          "heure": "2026-12-05T15:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "NNDNV",
+            "buts_pour": 8,
+            "buts_contre": 8,
+            "matchs": 5
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 68,
+            "proba_nul": 5,
+            "proba_ext": 32,
+            "signal": "FORT",
+            "favori": "Aston Villa",
+            "proba_favori": 68
+          },
+          "analyse": "🎯 Aston Villa largement favori (68%) • 🔥 Aston Villa : NNDNV (1 victoires)",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Premier League",
+          "date": "2026-12-05"
+        }
+      ],
+      "hors_saison": false
+    },
+    {
+      "code": "SA",
+      "nom": "Série A",
+      "meteo": "🌡️ 18°C ciel dégagé",
+      "classement": [],
+      "buteurs": [],
+      "matchs": [
+        {
+          "id": 558509,
+          "domicile": "Sassuolo",
+          "exterieur": "Napoli",
+          "heure": "2026-11-29T14:00:00Z",
+          "score": "0-0",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Sassuolo",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Sassuolo et Napoli • ✅ Score : 0-0",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
           "date": "2026-11-29"
         },
         {
-          "id": 560654,
-          "domicile": "Arsenal",
-          "exterieur": "Man City",
-          "heure": "2026-11-29T16:30:00Z",
+          "id": 558512,
+          "domicile": "Roma",
+          "exterieur": "Monza",
+          "heure": "2026-11-29T17:00:00Z",
+          "score": "4-0",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Roma",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Roma et Monza • ✅ Score : 4-0",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
+          "date": "2026-11-29"
+        },
+        {
+          "id": 558511,
+          "domicile": "Como 1907",
+          "exterieur": "Juventus",
+          "heure": "2026-11-29T19:45:00Z",
+          "score": "3-0",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Como 1907",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Como 1907 et Juventus • ✅ Score : 3-0",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
+          "date": "2026-11-29"
+        },
+        {
+          "id": 558516,
+          "domicile": "Lecce",
+          "exterieur": "Atalanta",
+          "heure": "2026-11-30T17:30:00Z",
+          "score": "1-2",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Lecce",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Lecce et Atalanta • ✅ Score : 1-2",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
+          "date": "2026-11-30"
+        },
+        {
+          "id": 558510,
+          "domicile": "Cagliari",
+          "exterieur": "Milan",
+          "heure": "2026-11-30T19:45:00Z",
+          "score": "0-1",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "DVVVV",
+            "buts_pour": 13,
+            "buts_contre": 7,
+            "matchs": 5
+          },
+          "oracle": {
+            "proba_dom": 36,
+            "proba_nul": 5,
+            "proba_ext": 64,
+            "signal": "FORT",
+            "favori": "Milan",
+            "proba_favori": 64
+          },
+          "analyse": "🎯 Milan largement favori (64%) • 💪 Milan : DVVVV (4 victoires) • ✅ Score : 0-1",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
+          "date": "2026-11-30"
+        },
+        {
+          "id": 558502,
+          "domicile": "Bologna",
+          "exterieur": "Roma",
+          "heure": "2026-12-04T19:45:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Bologna",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Bologna et Roma",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
+          "date": "2026-12-04"
+        },
+        {
+          "id": 558507,
+          "domicile": "Monza",
+          "exterieur": "Como 1907",
+          "heure": "2026-12-05T14:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Monza",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Monza et Como 1907",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
+          "date": "2026-12-05"
+        },
+        {
+          "id": 558501,
+          "domicile": "Frosinone",
+          "exterieur": "Inter",
+          "heure": "2026-12-05T17:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Frosinone",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Frosinone et Inter",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
+          "date": "2026-12-05"
+        },
+        {
+          "id": 558508,
+          "domicile": "Napoli",
+          "exterieur": "Lecce",
+          "heure": "2026-12-05T19:45:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Napoli",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Napoli et Lecce",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
+          "date": "2026-12-05"
+        },
+        {
+          "id": 558499,
+          "domicile": "Genoa",
+          "exterieur": "Torino",
+          "heure": "2026-12-06T11:30:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Genoa",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Genoa et Torino",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
+          "date": "2026-12-06"
+        },
+        {
+          "id": 558504,
+          "domicile": "Lazio",
+          "exterieur": "Atalanta",
+          "heure": "2026-12-06T14:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Lazio",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Lazio et Atalanta",
+          "meteo": "🌡️ 18°C ciel dégagé",
+          "ligue": "Série A",
+          "date": "2026-12-06"
+        }
+      ],
+      "hors_saison": false
+    },
+    {
+      "code": "PD",
+      "nom": "La Liga",
+      "meteo": "🌡️ 9°C couvert",
+      "classement": [],
+      "buteurs": [],
+      "matchs": [],
+      "hors_saison": false
+    },
+    {
+      "code": "FL1",
+      "nom": "Ligue 1",
+      "meteo": "🌡️ 8°C ciel dégagé",
+      "classement": [],
+      "buteurs": [],
+      "matchs": [],
+      "hors_saison": false
+    },
+    {
+      "code": "CL",
+      "nom": "Ligue des Champions",
+      "meteo": "🌡️ 11°C couvert",
+      "classement": [],
+      "buteurs": [],
+      "matchs": [
+        {
+          "id": 575408,
+          "domicile": "PSG",
+          "exterieur": "Roma",
+          "heure": "2026-11-25T20:00:00Z",
           "score": "2-2",
           "statut": "FINISHED",
           "groupe": "",
@@ -1463,24 +2067,57 @@
             "matchs": 0
           },
           "oracle": {
-            "proba_dom": 53,
+            "proba_dom": 54,
             "proba_nul": 5,
-            "proba_ext": 47,
+            "proba_ext": 46,
             "signal": "RISQUÉ",
-            "favori": "Arsenal",
-            "proba_favori": 53
+            "favori": "PSG",
+            "proba_favori": 54
           },
-          "analyse": "⚖️ Très serré entre Arsenal et Man City • ✅ Score : 2-2",
-          "meteo": "🌡️ 13°C pluie modérée",
-          "ligue": "Premier League",
-          "date": "2026-11-29"
+          "analyse": "⚖️ Très serré entre PSG et Roma • ✅ Score : 2-2",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-11-25"
         },
         {
-          "id": 560668,
-          "domicile": "Coventry City",
-          "exterieur": "Ipswich Town",
-          "heure": "2026-12-01T20:00:00Z",
-          "score": "2-0",
+          "id": 575409,
+          "domicile": "Club Brugge",
+          "exterieur": "Liverpool",
+          "heure": "2026-11-25T20:00:00Z",
+          "score": "0-3",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "DVVVD",
+            "buts_pour": 11,
+            "buts_contre": 10,
+            "matchs": 5
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 66,
+            "proba_nul": 5,
+            "proba_ext": 34,
+            "signal": "FORT",
+            "favori": "Club Brugge",
+            "proba_favori": 66
+          },
+          "analyse": "🎯 Club Brugge largement favori (66%) • 🔥 Club Brugge : DVVVD (3 victoires) • ✅ Score : 0-3",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-11-25"
+        },
+        {
+          "id": 575410,
+          "domicile": "Lille",
+          "exterieur": "Bayern",
+          "heure": "2026-11-25T20:00:00Z",
+          "score": "2-1",
           "statut": "FINISHED",
           "groupe": "",
           "stats_dom": {
@@ -1496,23 +2133,89 @@
             "matchs": 0
           },
           "oracle": {
-            "proba_dom": 55,
+            "proba_dom": 54,
             "proba_nul": 5,
-            "proba_ext": 45,
+            "proba_ext": 46,
             "signal": "RISQUÉ",
-            "favori": "Coventry City",
-            "proba_favori": 55
+            "favori": "Lille",
+            "proba_favori": 54
           },
-          "analyse": "⚖️ Très serré entre Coventry City et Ipswich Town • ✅ Score : 2-0",
-          "meteo": "🌡️ 13°C pluie modérée",
-          "ligue": "Premier League",
-          "date": "2026-12-01"
+          "analyse": "⚖️ Très serré entre Lille et Bayern • ✅ Score : 2-1",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-11-25"
         },
         {
-          "id": 560663,
-          "domicile": "Liverpool",
-          "exterieur": "Sunderland",
-          "heure": "2026-12-02T19:30:00Z",
+          "id": 575411,
+          "domicile": "Sporting CP",
+          "exterieur": "Man United",
+          "heure": "2026-11-25T20:00:00Z",
+          "score": "2-2",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Sporting CP",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Sporting CP et Man United • ✅ Score : 2-2",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-11-25"
+        },
+        {
+          "id": 575412,
+          "domicile": "Shaktar",
+          "exterieur": "Fenerbahçe",
+          "heure": "2026-11-25T20:00:00Z",
+          "score": "0-1",
+          "statut": "FINISHED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Shaktar",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Shaktar et Fenerbahçe • ✅ Score : 0-1",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-11-25"
+        },
+        {
+          "id": 575413,
+          "domicile": "Villarreal",
+          "exterieur": "Sabah FK",
+          "heure": "2026-12-08T17:45:00Z",
           "score": "VS",
           "statut": "TIMED",
           "groupe": "",
@@ -1523,136 +2226,103 @@
             "matchs": 0
           },
           "stats_ext": {
-            "forme": "NDVND",
-            "buts_pour": 2,
-            "buts_contre": 5,
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Villarreal",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Villarreal et Sabah FK",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-12-08"
+        },
+        {
+          "id": 575414,
+          "domicile": "Viking",
+          "exterieur": "Feyenoord",
+          "heure": "2026-12-08T17:45:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Viking",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Viking et Feyenoord",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-12-08"
+        },
+        {
+          "id": 575415,
+          "domicile": "Barça",
+          "exterieur": "Man City",
+          "heure": "2026-12-08T20:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "DNNNV",
+            "buts_pour": 8,
+            "buts_contre": 8,
             "matchs": 5
           },
           "oracle": {
-            "proba_dom": 60,
+            "proba_dom": 43,
             "proba_nul": 5,
-            "proba_ext": 40,
-            "signal": "MOYEN",
-            "favori": "Liverpool",
-            "proba_favori": 60
-          },
-          "analyse": "⚡ Liverpool favori (60%) • 💪 Sunderland : NDVND (1 victoires)",
-          "meteo": "🌡️ 13°C pluie modérée",
-          "ligue": "Premier League",
-          "date": "2026-12-02"
-        },
-        {
-          "id": 560664,
-          "domicile": "Hull City",
-          "exterieur": "Nottingham",
-          "heure": "2026-12-02T19:30:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 58,
-            "proba_nul": 5,
-            "proba_ext": 42,
-            "signal": "MOYEN",
-            "favori": "Hull City",
-            "proba_favori": 58
-          },
-          "analyse": "⚡ Hull City favori (58%)",
-          "meteo": "🌡️ 13°C pluie modérée",
-          "ligue": "Premier League",
-          "date": "2026-12-02"
-        },
-        {
-          "id": 560665,
-          "domicile": "Chelsea",
-          "exterieur": "Crystal Palace",
-          "heure": "2026-12-02T19:30:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "DDDDD",
-            "buts_pour": 5,
-            "buts_contre": 13,
-            "matchs": 5
-          },
-          "oracle": {
-            "proba_dom": 64,
-            "proba_nul": 5,
-            "proba_ext": 36,
-            "signal": "FORT",
-            "favori": "Chelsea",
-            "proba_favori": 64
-          },
-          "analyse": "🎯 Chelsea largement favori (64%) • 💪 Crystal Palace : DDDDD (0 victoires)",
-          "meteo": "🌡️ 13°C pluie modérée",
-          "ligue": "Premier League",
-          "date": "2026-12-02"
-        },
-        {
-          "id": 560669,
-          "domicile": "Man City",
-          "exterieur": "Leeds United",
-          "heure": "2026-12-02T19:30:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 56,
-            "proba_nul": 5,
-            "proba_ext": 44,
+            "proba_ext": 57,
             "signal": "MOYEN",
             "favori": "Man City",
-            "proba_favori": 56
+            "proba_favori": 57
           },
-          "analyse": "⚡ Man City favori (56%)",
-          "meteo": "🌡️ 13°C pluie modérée",
-          "ligue": "Premier League",
-          "date": "2026-12-02"
+          "analyse": "⚡ Man City favori (57%) • 💪 Man City : DNNNV (1 victoires)",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-12-08"
         },
         {
-          "id": 560666,
+          "id": 575416,
           "domicile": "Aston Villa",
-          "exterieur": "Everton",
-          "heure": "2026-12-02T20:15:00Z",
+          "exterieur": "PSG",
+          "heure": "2026-12-08T20:00:00Z",
           "score": "VS",
           "statut": "TIMED",
           "groupe": "",
           "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
+            "forme": "NNDNV",
+            "buts_pour": 8,
+            "buts_contre": 8,
+            "matchs": 5
           },
           "stats_ext": {
             "forme": "",
@@ -1661,23 +2331,23 @@
             "matchs": 0
           },
           "oracle": {
-            "proba_dom": 50,
+            "proba_dom": 63,
             "proba_nul": 5,
-            "proba_ext": 50,
-            "signal": "RISQUÉ",
-            "favori": "Everton",
-            "proba_favori": 50
+            "proba_ext": 37,
+            "signal": "FORT",
+            "favori": "Aston Villa",
+            "proba_favori": 63
           },
-          "analyse": "⚖️ Très serré entre Aston Villa et Everton",
-          "meteo": "🌡️ 13°C pluie modérée",
-          "ligue": "Premier League",
-          "date": "2026-12-02"
+          "analyse": "🎯 Aston Villa largement favori (63%) • 🔥 Aston Villa : NNDNV (1 victoires)",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-12-08"
         },
         {
-          "id": 560667,
-          "domicile": "Brentford",
-          "exterieur": "Arsenal",
-          "heure": "2026-12-02T20:15:00Z",
+          "id": 575417,
+          "domicile": "Bayern",
+          "exterieur": "Slavia Praha",
+          "heure": "2026-12-08T20:00:00Z",
           "score": "VS",
           "statut": "TIMED",
           "groupe": "",
@@ -1694,55 +2364,52 @@
             "matchs": 0
           },
           "oracle": {
-            "proba_dom": 48,
+            "proba_dom": 54,
             "proba_nul": 5,
-            "proba_ext": 52,
+            "proba_ext": 46,
             "signal": "RISQUÉ",
-            "favori": "Arsenal",
-            "proba_favori": 52
+            "favori": "Bayern",
+            "proba_favori": 54
           },
-          "analyse": "⚖️ Très serré entre Brentford et Arsenal",
-          "meteo": "🌡️ 13°C pluie modérée",
-          "ligue": "Premier League",
-          "date": "2026-12-02"
+          "analyse": "⚖️ Très serré entre Bayern et Slavia Praha",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-12-08"
+        },
+        {
+          "id": 575418,
+          "domicile": "Napoli",
+          "exterieur": "Club Brugge",
+          "heure": "2026-12-08T20:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "DVVVD",
+            "buts_pour": 11,
+            "buts_contre": 10,
+            "matchs": 5
+          },
+          "oracle": {
+            "proba_dom": 39,
+            "proba_nul": 5,
+            "proba_ext": 61,
+            "signal": "FORT",
+            "favori": "Club Brugge",
+            "proba_favori": 61
+          },
+          "analyse": "🎯 Club Brugge largement favori (61%) • 💪 Club Brugge : DVVVD (3 victoires)",
+          "meteo": "🌡️ 11°C couvert",
+          "ligue": "Ligue des Champions",
+          "date": "2026-12-08"
         }
       ],
-      "hors_saison": false
-    },
-    {
-      "code": "SA",
-      "nom": "Série A",
-      "meteo": "🌡️ 10°C peu nuageux",
-      "classement": [],
-      "buteurs": [],
-      "matchs": [],
-      "hors_saison": false
-    },
-    {
-      "code": "PD",
-      "nom": "La Liga",
-      "meteo": "🌡️ 9°C nuageux",
-      "classement": [],
-      "buteurs": [],
-      "matchs": [],
-      "hors_saison": false
-    },
-    {
-      "code": "FL1",
-      "nom": "Ligue 1",
-      "meteo": "🌡️ 9°C ciel dégagé",
-      "classement": [],
-      "buteurs": [],
-      "matchs": [],
-      "hors_saison": false
-    },
-    {
-      "code": "CL",
-      "nom": "Ligue des Champions",
-      "meteo": "🌡️ 13°C pluie modérée",
-      "classement": [],
-      "buteurs": [],
-      "matchs": [],
       "hors_saison": false
     }
   ]
