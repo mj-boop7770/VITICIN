@@ -1,5 +1,5 @@
 {
-  "total_matchs": 166,
+  "total_matchs": 167,
   "matchs": [
     {
       "id": 537408,
@@ -2348,7 +2348,21 @@
       "favori": "Shaktar",
       "forme_dom": "",
       "forme_ext": ""
+    },
+    {
+      "id": 560662,
+      "domicile": "Tottenham",
+      "exterieur": "Fulham",
+      "score": "1-1",
+      "date": "2026-12-03",
+      "ligue": "Premier League",
+      "oracle_signal": "MOYEN",
+      "oracle_proba_dom": 60,
+      "oracle_proba_ext": 40,
+      "favori": "Tottenham",
+      "forme_dom": "",
+      "forme_ext": ""
     }
   ],
-  "derniere_maj": "2026-12-03"
+  "derniere_maj": "2026-12-04"
 }
