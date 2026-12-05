@@ -1,5 +1,5 @@
 {
-  "total_matchs": 167,
+  "total_matchs": 168,
   "matchs": [
     {
       "id": 537408,
@@ -2360,6 +2360,20 @@
       "oracle_proba_dom": 60,
       "oracle_proba_ext": 40,
       "favori": "Tottenham",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560676,
+      "domicile": "Chelsea",
+      "exterieur": "Liverpool",
+      "score": "3-0",
+      "date": "2026-12-05",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 50,
+      "oracle_proba_ext": 50,
+      "favori": "Liverpool",
       "forme_dom": "",
       "forme_ext": ""
     }
