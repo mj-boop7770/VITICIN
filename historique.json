@@ -1,5 +1,5 @@
 {
-  "total_matchs": 168,
+  "total_matchs": 173,
   "matchs": [
     {
       "id": 537408,
@@ -2374,6 +2374,76 @@
       "oracle_proba_dom": 50,
       "oracle_proba_ext": 50,
       "favori": "Liverpool",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560678,
+      "domicile": "Bournemouth",
+      "exterieur": "Hull City",
+      "score": "0-2",
+      "date": "2026-12-05",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 51,
+      "oracle_proba_ext": 49,
+      "favori": "Bournemouth",
+      "forme_dom": "VVVND",
+      "forme_ext": "DVVNV"
+    },
+    {
+      "id": 560679,
+      "domicile": "Aston Villa",
+      "exterieur": "Crystal Palace",
+      "score": "3-3",
+      "date": "2026-12-05",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 65,
+      "oracle_proba_ext": 35,
+      "favori": "Aston Villa",
+      "forme_dom": "NDNVN",
+      "forme_ext": "DDDDN"
+    },
+    {
+      "id": 560673,
+      "domicile": "Man United",
+      "exterieur": "Coventry City",
+      "score": "3-1",
+      "date": "2026-12-05",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 52,
+      "oracle_proba_ext": 48,
+      "favori": "Man United",
+      "forme_dom": "DNDDV",
+      "forme_ext": ""
+    },
+    {
+      "id": 560680,
+      "domicile": "Nottingham",
+      "exterieur": "Brighton Hove",
+      "score": "0-0",
+      "date": "2026-12-05",
+      "ligue": "Premier League",
+      "oracle_signal": "MOYEN",
+      "oracle_proba_dom": 43,
+      "oracle_proba_ext": 57,
+      "favori": "Brighton Hove",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560677,
+      "domicile": "Brentford",
+      "exterieur": "Man City",
+      "score": "1-1",
+      "date": "2026-12-05",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 49,
+      "oracle_proba_ext": 51,
+      "favori": "Man City",
       "forme_dom": "",
       "forme_ext": ""
     }
