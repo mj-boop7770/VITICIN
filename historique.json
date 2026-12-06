@@ -1,5 +1,5 @@
 {
-  "total_matchs": 173,
+  "total_matchs": 176,
   "matchs": [
     {
       "id": 537408,
@@ -2444,6 +2444,48 @@
       "oracle_proba_dom": 49,
       "oracle_proba_ext": 51,
       "favori": "Man City",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560675,
+      "domicile": "Newcastle",
+      "exterieur": "Sunderland",
+      "score": "0-1",
+      "date": "2026-12-06",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 67,
+      "oracle_proba_ext": 33,
+      "favori": "Newcastle",
+      "forme_dom": "NNVVD",
+      "forme_ext": ""
+    },
+    {
+      "id": 560681,
+      "domicile": "Everton",
+      "exterieur": "Fulham",
+      "score": "2-2",
+      "date": "2026-12-06",
+      "ligue": "Premier League",
+      "oracle_signal": "MOYEN",
+      "oracle_proba_dom": 56,
+      "oracle_proba_ext": 44,
+      "favori": "Everton",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560672,
+      "domicile": "Tottenham",
+      "exterieur": "Arsenal",
+      "score": "1-1",
+      "date": "2026-12-06",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 45,
+      "oracle_proba_ext": 55,
+      "favori": "Arsenal",
       "forme_dom": "",
       "forme_ext": ""
     }
