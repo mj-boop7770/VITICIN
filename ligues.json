@@ -1,12 +1,19 @@
 {
-  "mise_a_jour": "2026-12-06T23:47:11Z",
+  "mise_a_jour": "2026-12-07T18:00:14Z",
   "news_globales": [
     {
-      "titre": "Grégory Christ, 44 ans, l’ancien joueur de Charleroi, est toujours footballeur en P2 : \"J’ai commencé à travailler pour la première fois à 42 ans\"",
-      "description": "L’ex-milieu de Charleroi évolue toujours dans les séries provinciales, loin du faste du Mambourg où il avait explosé il y a vingt ans. Il revient sur sa carrière en Belgique où il est passé par Charleroi mais aussi Saint-Trond qui s’affrontent samedi. ...",
+      "titre": "Ambiance dans les rues de Rochefort lors du 8e de finale (remporté) face à Malines : “On parle de nous partout en Belgique, et ça, c’est une fierté”",
+      "description": "L’Union rochefortoise s’est qualifiée pour les 1/4 de finale de la Coupe de Belgique de football, ce dimanche après-midi, en venant à bout du KV Malines (1-0), ce dimanche. Ambiance dans les rues rochefortoises, avant le coup d’envoi. ...",
       "source": "dh.be",
-      "url": "https://www.dhnet.be/sports/football/division-1a/charleroi/2026/11/21/gregory-christ-44-ans-lancien-joueur-de-charleroi-est-toujours-footballeur-en-p2-jai-commence-a-travailler-pour-la-premiere-fois-a-42-ans-DAIPZRPUO5CXRDEADXWPJ4A2WY/",
-      "date": "2026-11-21"
+      "url": "https://www.dhnet.be/regions/namur/2026/12/06/ambiance-dans-les-rues-de-rochefort-lors-du-8e-de-finale-remporte-face-a-malines-on-parle-de-nous-partout-en-belgique-et-ca-cest-une-fierte-NARM5T7FSFBJNN6AFRXGDDK7UQ/",
+      "date": "2026-12-06"
+    },
+    {
+      "titre": "Ambiance dans les rues de Rochefort avant le 8e de finale (remporté) face à Malines : “On parle de nous partout en Belgique, et ça, c’est une fierté”",
+      "description": "L’Union rochefortoise s’est qualifiée pour les 1/4 de finale de la Coupe de Belgique de football, ce dimanche après-midi, en venant à bout du KV Malines (1-0), ce dimanche. Ambiance dans les rues rochefortoises, avant le coup d’envoi. ...",
+      "source": "Lavenir.net",
+      "url": "https://www.lavenir.net/regions/namur/2026/12/06/ambiance-dans-les-rues-de-rochefort-avant-le-8e-de-finale-remporte-face-a-malines-on-parle-de-nous-partout-en-belgique-et-ca-cest-une-fierte-K7WIJC2AORA45FC55ASE6FILPE/",
+      "date": "2026-12-06"
     },
     {
       "titre": "Buteurs luxembourgeois en D3 : derrière Copette, le désert",
@@ -20,7 +27,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 10°C couvert",
+      "meteo": "🌡️ 17°C partiellement nuageux",
       "classement": [
         {
           "pos": 1,
@@ -835,7 +842,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 10°C couvert",
+          "meteo": "🌡️ 17°C partiellement nuageux",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -868,7 +875,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 10°C couvert",
+          "meteo": "🌡️ 17°C partiellement nuageux",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -901,7 +908,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 10°C couvert",
+          "meteo": "🌡️ 17°C partiellement nuageux",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -934,7 +941,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 10°C couvert",
+          "meteo": "🌡️ 17°C partiellement nuageux",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -967,7 +974,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 10°C couvert",
+          "meteo": "🌡️ 17°C partiellement nuageux",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -977,7 +984,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 8°C couvert",
+      "meteo": "🌡️ 6°C couvert",
       "classement": [
         {
           "pos": 1,
@@ -1372,7 +1379,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Nottingham et Brighton Hove • 🔥 Nottingham : VDVNN (2 victoires) • 💪 Brighton Hove : VDDNN (1 victoires) • ✅ Score : 0-0",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-05"
         },
@@ -1405,7 +1412,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Brentford et Man City • 🔥 Brentford : DVVNN (2 victoires) • 💪 Man City : NNNVN (1 victoires) • ✅ Score : 1-1",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-05"
         },
@@ -1438,7 +1445,7 @@
             "proba_favori": 67
           },
           "analyse": "🎯 Newcastle largement favori (67%) • 🔥 Newcastle : NNVVD (2 victoires) • ✅ Score : 0-1",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-06"
         },
@@ -1471,7 +1478,7 @@
             "proba_favori": 56
           },
           "analyse": "⚡ Everton favori (56%) • ✅ Score : 2-2",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-06"
         },
@@ -1504,7 +1511,7 @@
             "proba_favori": 55
           },
           "analyse": "⚖️ Très serré entre Tottenham et Arsenal • ✅ Score : 1-1",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-06"
         },
@@ -1537,7 +1544,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Newcastle largement favori (61%) • 💪 Newcastle : NNVVD (2 victoires)",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1570,7 +1577,7 @@
             "proba_favori": 53
           },
           "analyse": "⚖️ Très serré entre Liverpool et Leeds United",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1603,7 +1610,7 @@
             "proba_favori": 65
           },
           "analyse": "🎯 Brentford largement favori (65%) • 💪 Brentford : DVVNN (2 victoires)",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1636,7 +1643,7 @@
             "proba_favori": 62
           },
           "analyse": "🎯 Man City largement favori (62%) • 🔥 Man City : NNNVN (1 victoires)",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1669,7 +1676,7 @@
             "proba_favori": 60
           },
           "analyse": "⚡ Nottingham favori (60%) • 💪 Nottingham : VDVNN (2 victoires)",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1702,7 +1709,7 @@
             "proba_favori": 63
           },
           "analyse": "🎯 Brighton Hove largement favori (63%) • 🔥 Brighton Hove : VDDNN (1 victoires)",
-          "meteo": "🌡️ 8°C couvert",
+          "meteo": "🌡️ 6°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-13"
         }
@@ -1712,7 +1719,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 20°C pluie modérée",
+      "meteo": "🌡️ 14°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1721,7 +1728,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 7°C nuageux",
+      "meteo": "🌡️ 9°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1730,7 +1737,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 2°C brume",
+      "meteo": "🌡️ 1°C brume",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1739,7 +1746,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 8°C couvert",
+      "meteo": "🌡️ 6°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
