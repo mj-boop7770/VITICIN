@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-07T18:00:14Z",
+  "mise_a_jour": "2026-12-08T06:01:43Z",
   "news_globales": [
     {
       "titre": "Ambiance dans les rues de Rochefort lors du 8e de finale (remporté) face à Malines : “On parle de nous partout en Belgique, et ça, c’est une fierté”",
@@ -27,7 +27,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 17°C partiellement nuageux",
+      "meteo": "🌡️ 6°C ciel dégagé",
       "classement": [
         {
           "pos": 1,
@@ -842,7 +842,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 17°C partiellement nuageux",
+          "meteo": "🌡️ 6°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -875,7 +875,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 17°C partiellement nuageux",
+          "meteo": "🌡️ 6°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -908,7 +908,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 17°C partiellement nuageux",
+          "meteo": "🌡️ 6°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -941,7 +941,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 17°C partiellement nuageux",
+          "meteo": "🌡️ 6°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -974,7 +974,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 17°C partiellement nuageux",
+          "meteo": "🌡️ 6°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -1719,7 +1719,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 14°C couvert",
+      "meteo": "🌡️ 6°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1728,7 +1728,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 9°C ciel dégagé",
+      "meteo": "🌡️ 4°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1737,7 +1737,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 1°C brume",
+      "meteo": "🌡️ 0°C brume",
       "classement": [],
       "buteurs": [],
       "matchs": [],
