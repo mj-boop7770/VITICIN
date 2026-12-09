@@ -1,6 +1,20 @@
 {
-  "mise_a_jour": "2026-12-09T03:06:29Z",
+  "mise_a_jour": "2026-12-09T19:46:20Z",
   "news_globales": [
+    {
+      "titre": "LibreOffice bat des records : il atteint 6 millions de téléchargements mensuels et plus de 22 000 donateurs, porté par la version 26.8 « sans IA » et le rejet croissant des technologies américaines",
+      "description": "Le logiciel libre et open source LibreOffice a atteint des records historiques en novembre 2026 avec six millions de téléchargements et plus de 22 000 donateurs. Cette croissance s'explique par la sortie de la version 26.8, qui se distingue par une politique …",
+      "source": "Developpez.com",
+      "url": "https://solutions-entreprise.developpez.com/actu/389894/LibreOffice-bat-des-records-il-atteint-6-millions-de-telechargements-mensuels-et-plus-de-22-000-donateurs-porte-par-la-version-26-8-sans-IA-et-le-rejet-croissant-des-technologies-americaines/",
+      "date": "2026-12-08"
+    },
+    {
+      "titre": "Raphinha, déjà favori pour le Ballon d’or 2027 ? \"Il est actuellement le meilleur du monde\"",
+      "description": "Raphinha (25 buts) réalise une saison déjà historique. Manchester City est prévenu. ...",
+      "source": "Lavenir.net",
+      "url": "https://www.lavenir.net/sports/football/2026/12/08/raphinha-deja-favori-pour-le-ballon-dor-2027-il-est-actuellement-le-meilleur-du-monde-IVHEUOPM3NGZJA4BFIPUYVNXZU/",
+      "date": "2026-12-08"
+    },
     {
       "titre": "Ambiance dans les rues de Rochefort lors du 8e de finale (remporté) face à Malines : “On parle de nous partout en Belgique, et ça, c’est une fierté”",
       "description": "L’Union rochefortoise s’est qualifiée pour les 1/4 de finale de la Coupe de Belgique de football, ce dimanche après-midi, en venant à bout du KV Malines (1-0), ce dimanche. Ambiance dans les rues rochefortoises, avant le coup d’envoi. ...",
@@ -27,7 +41,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 6°C ciel dégagé",
+      "meteo": "🌡️ 11°C ciel dégagé",
       "classement": [
         {
           "pos": 1,
@@ -842,7 +856,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 6°C ciel dégagé",
+          "meteo": "🌡️ 11°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -875,7 +889,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 6°C ciel dégagé",
+          "meteo": "🌡️ 11°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -908,7 +922,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 6°C ciel dégagé",
+          "meteo": "🌡️ 11°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -941,7 +955,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 6°C ciel dégagé",
+          "meteo": "🌡️ 11°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -974,7 +988,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 6°C ciel dégagé",
+          "meteo": "🌡️ 11°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -984,7 +998,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 10°C nuageux",
+      "meteo": "🌡️ 12°C nuageux",
       "classement": [
         {
           "pos": 1,
@@ -1379,7 +1393,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Nottingham et Brighton Hove • 🔥 Nottingham : VDVNN (2 victoires) • 💪 Brighton Hove : VDDNN (1 victoires) • ✅ Score : 0-0",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-05"
         },
@@ -1412,7 +1426,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Brentford et Man City • 🔥 Brentford : DVVNN (2 victoires) • 💪 Man City : NNVND (1 victoires) • ✅ Score : 1-1",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-05"
         },
@@ -1445,7 +1459,7 @@
             "proba_favori": 67
           },
           "analyse": "🎯 Newcastle largement favori (67%) • 🔥 Newcastle : NNVVD (2 victoires) • ✅ Score : 0-1",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-06"
         },
@@ -1478,7 +1492,7 @@
             "proba_favori": 56
           },
           "analyse": "⚡ Everton favori (56%) • ✅ Score : 2-2",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-06"
         },
@@ -1511,7 +1525,7 @@
             "proba_favori": 55
           },
           "analyse": "⚖️ Très serré entre Tottenham et Arsenal • ✅ Score : 1-1",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-06"
         },
@@ -1544,7 +1558,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Newcastle largement favori (61%) • 💪 Newcastle : NNVVD (2 victoires)",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1577,7 +1591,7 @@
             "proba_favori": 53
           },
           "analyse": "⚖️ Très serré entre Liverpool et Leeds United",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1610,7 +1624,7 @@
             "proba_favori": 65
           },
           "analyse": "🎯 Brentford largement favori (65%) • 💪 Brentford : DVVNN (2 victoires)",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1643,7 +1657,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Man City largement favori (61%) • 🔥 Man City : NNVND (1 victoires)",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1676,7 +1690,7 @@
             "proba_favori": 60
           },
           "analyse": "⚡ Nottingham favori (60%) • 💪 Nottingham : VDVNN (2 victoires)",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1709,7 +1723,7 @@
             "proba_favori": 63
           },
           "analyse": "🎯 Brighton Hove largement favori (63%) • 🔥 Brighton Hove : VDDNN (1 victoires)",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 12°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-13"
         }
@@ -1719,7 +1733,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 7°C ciel dégagé",
+      "meteo": "🌡️ 10°C légère pluie",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1728,7 +1742,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 4°C ciel dégagé",
+      "meteo": "🌡️ 6°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1737,7 +1751,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 5°C brume",
+      "meteo": "🌡️ 11°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1746,7 +1760,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 10°C nuageux",
+      "meteo": "🌡️ 12°C nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
