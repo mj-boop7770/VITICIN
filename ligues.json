@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-10T21:42:47Z",
+  "mise_a_jour": "2026-12-11T22:42:55Z",
   "news_globales": [
     {
       "titre": "LibreOffice bat des records : il atteint 6 millions de téléchargements mensuels et plus de 22 000 donateurs, porté par la version 26.8 « sans IA » et le rejet croissant des technologies américaines",
@@ -998,7 +998,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 10°C nuageux",
+      "meteo": "🌡️ 2°C ciel dégagé",
       "classement": [
         {
           "pos": 1,
@@ -1393,7 +1393,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Nottingham et Brighton Hove • 🔥 Nottingham : VDVNN (2 victoires) • 💪 Brighton Hove : VDDNN (1 victoires) • ✅ Score : 0-0",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-05"
         },
@@ -1426,7 +1426,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Brentford et Man City • 🔥 Brentford : DVVNN (2 victoires) • 💪 Man City : NNVND (1 victoires) • ✅ Score : 1-1",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-05"
         },
@@ -1459,7 +1459,7 @@
             "proba_favori": 67
           },
           "analyse": "🎯 Newcastle largement favori (67%) • 🔥 Newcastle : NNVVD (2 victoires) • ✅ Score : 0-1",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-06"
         },
@@ -1492,7 +1492,7 @@
             "proba_favori": 56
           },
           "analyse": "⚡ Everton favori (56%) • ✅ Score : 2-2",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-06"
         },
@@ -1525,7 +1525,7 @@
             "proba_favori": 55
           },
           "analyse": "⚖️ Très serré entre Tottenham et Arsenal • ✅ Score : 1-1",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-06"
         },
@@ -1558,7 +1558,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Newcastle largement favori (61%) • 💪 Newcastle : NNVVD (2 victoires)",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1591,7 +1591,7 @@
             "proba_favori": 53
           },
           "analyse": "⚖️ Très serré entre Liverpool et Leeds United",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1624,7 +1624,7 @@
             "proba_favori": 65
           },
           "analyse": "🎯 Brentford largement favori (65%) • 💪 Brentford : DVVNN (2 victoires)",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1657,7 +1657,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Man City largement favori (61%) • 🔥 Man City : NNVND (1 victoires)",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-12"
         },
@@ -1690,7 +1690,7 @@
             "proba_favori": 60
           },
           "analyse": "⚡ Nottingham favori (60%) • 💪 Nottingham : VDVNN (2 victoires)",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1723,7 +1723,7 @@
             "proba_favori": 63
           },
           "analyse": "🎯 Brighton Hove largement favori (63%) • 🔥 Brighton Hove : VDDNN (1 victoires)",
-          "meteo": "🌡️ 10°C nuageux",
+          "meteo": "🌡️ 2°C ciel dégagé",
           "ligue": "Premier League",
           "date": "2026-12-13"
         }
@@ -1733,823 +1733,34 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 13°C nuageux",
+      "meteo": "🌡️ 9°C ciel dégagé",
       "classement": [],
-      "buteurs": [
-        {
-          "joueur": "Donyell Malen",
-          "equipe": "Roma",
-          "buts": 13,
-          "passes": 3
-        },
-        {
-          "joueur": "Gustavo Varela",
-          "equipe": "Monza",
-          "buts": 12,
-          "passes": 1
-        },
-        {
-          "joueur": "Nikola Krstović",
-          "equipe": "Atalanta",
-          "buts": 9,
-          "passes": 2
-        },
-        {
-          "joueur": "Marcus Thuram-Ulien",
-          "equipe": "Inter",
-          "buts": 9,
-          "passes": 3
-        },
-        {
-          "joueur": "Francesco Esposito",
-          "equipe": "Inter",
-          "buts": 8,
-          "passes": 1
-        },
-        {
-          "joueur": "Antonio Raimondo",
-          "equipe": "Frosinone",
-          "buts": 8,
-          "passes": 0
-        },
-        {
-          "joueur": "Anastasios Douvikas",
-          "equipe": "Como 1907",
-          "buts": 7,
-          "passes": 0
-        },
-        {
-          "joueur": "Alphadjo Cisse",
-          "equipe": "Milan",
-          "buts": 6,
-          "passes": 0
-        },
-        {
-          "joueur": "Adrien Rabiot",
-          "equipe": "Milan",
-          "buts": 6,
-          "passes": 6
-        },
-        {
-          "joueur": "Milutin Osmajić",
-          "equipe": "Genoa",
-          "buts": 6,
-          "passes": 1
-        }
-      ],
+      "buteurs": [],
       "matchs": [],
       "hors_saison": false
     },
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 5°C ciel dégagé",
+      "meteo": "🌡️ 6°C ciel dégagé",
       "classement": [],
       "buteurs": [],
-      "matchs": [
-        {
-          "id": 564775,
-          "domicile": "Athletic",
-          "exterieur": "Real Madrid",
-          "heure": "2026-12-06T15:15:00Z",
-          "score": "1-1",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Athletic",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Athletic et Real Madrid • ✅ Score : 1-1",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-06"
-        },
-        {
-          "id": 564774,
-          "domicile": "Getafe",
-          "exterieur": "Valencia",
-          "heure": "2026-12-06T17:30:00Z",
-          "score": "0-3",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "VDVNV",
-            "buts_pour": 6,
-            "buts_contre": 4,
-            "matchs": 5
-          },
-          "oracle": {
-            "proba_dom": 40,
-            "proba_nul": 5,
-            "proba_ext": 60,
-            "signal": "MOYEN",
-            "favori": "Valencia",
-            "proba_favori": 60
-          },
-          "analyse": "⚡ Valencia favori (60%) • 💪 Valencia : VDVNV (3 victoires) • ✅ Score : 0-3",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-06"
-        },
-        {
-          "id": 564771,
-          "domicile": "Atleti",
-          "exterieur": "Real Betis",
-          "heure": "2026-12-06T20:00:00Z",
-          "score": "5-6",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Atleti",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Atleti et Real Betis • ✅ Score : 5-6",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-06"
-        },
-        {
-          "id": 564769,
-          "domicile": "Sevilla FC",
-          "exterieur": "Málaga",
-          "heure": "2026-12-07T20:00:00Z",
-          "score": "6-1",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "DNNVV",
-            "buts_pour": 12,
-            "buts_contre": 7,
-            "matchs": 5
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 66,
-            "proba_nul": 5,
-            "proba_ext": 34,
-            "signal": "FORT",
-            "favori": "Sevilla FC",
-            "proba_favori": 66
-          },
-          "analyse": "🎯 Sevilla FC largement favori (66%) • 🔥 Sevilla FC : DNNVV (2 victoires) • ✅ Score : 6-1",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-07"
-        },
-        {
-          "id": 564698,
-          "domicile": "Rayo Vallecano",
-          "exterieur": "Athletic",
-          "heure": "2026-12-09T19:00:00Z",
-          "score": "0-5",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Rayo Vallecano",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Rayo Vallecano et Athletic • ✅ Score : 0-5",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-09"
-        },
-        {
-          "id": 564783,
-          "domicile": "Elche",
-          "exterieur": "Sevilla FC",
-          "heure": "2026-12-11T20:00:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "DDNDD",
-            "buts_pour": 3,
-            "buts_contre": 9,
-            "matchs": 5
-          },
-          "stats_ext": {
-            "forme": "DNNVV",
-            "buts_pour": 12,
-            "buts_contre": 7,
-            "matchs": 5
-          },
-          "oracle": {
-            "proba_dom": 39,
-            "proba_nul": 5,
-            "proba_ext": 61,
-            "signal": "FORT",
-            "favori": "Sevilla FC",
-            "proba_favori": 61
-          },
-          "analyse": "🎯 Sevilla FC largement favori (61%) • 🔥 Elche : DDNDD (0 victoires) • 💪 Sevilla FC : DNNVV (2 victoires)",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-11"
-        },
-        {
-          "id": 564782,
-          "domicile": "Levante",
-          "exterieur": "Alavés",
-          "heure": "2026-12-12T13:00:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Levante",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Levante et Alavés",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-12"
-        },
-        {
-          "id": 564784,
-          "domicile": "Villarreal",
-          "exterieur": "Rayo Vallecano",
-          "heure": "2026-12-12T15:15:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Villarreal",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Villarreal et Rayo Vallecano",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-12"
-        },
-        {
-          "id": 564779,
-          "domicile": "Málaga",
-          "exterieur": "Barça",
-          "heure": "2026-12-12T17:30:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Málaga",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Málaga et Barça",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-12"
-        },
-        {
-          "id": 564785,
-          "domicile": "Real Betis",
-          "exterieur": "Santander",
-          "heure": "2026-12-12T20:00:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Real Betis",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Real Betis et Santander",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-12"
-        },
-        {
-          "id": 564787,
-          "domicile": "Atleti",
-          "exterieur": "Valencia",
-          "heure": "2026-12-13T13:00:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "VDVNV",
-            "buts_pour": 6,
-            "buts_contre": 4,
-            "matchs": 5
-          },
-          "oracle": {
-            "proba_dom": 40,
-            "proba_nul": 5,
-            "proba_ext": 60,
-            "signal": "MOYEN",
-            "favori": "Valencia",
-            "proba_favori": 60
-          },
-          "analyse": "⚡ Valencia favori (60%) • 💪 Valencia : VDVNV (3 victoires)",
-          "meteo": "🌡️ 5°C ciel dégagé",
-          "ligue": "La Liga",
-          "date": "2026-12-13"
-        }
-      ],
+      "matchs": [],
       "hors_saison": false
     },
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 10°C couvert",
+      "meteo": "🌡️ 6°C nuageux",
       "classement": [],
       "buteurs": [],
-      "matchs": [
-        {
-          "id": 559610,
-          "domicile": "Strasbourg",
-          "exterieur": "Lorient",
-          "heure": "2026-12-05T19:45:00Z",
-          "score": "0-2",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "DVNDV",
-            "buts_pour": 5,
-            "buts_contre": 5,
-            "matchs": 5
-          },
-          "oracle": {
-            "proba_dom": 43,
-            "proba_nul": 5,
-            "proba_ext": 57,
-            "signal": "MOYEN",
-            "favori": "Lorient",
-            "proba_favori": 57
-          },
-          "analyse": "⚡ Lorient favori (57%) • 💪 Lorient : DVNDV (2 victoires) • ✅ Score : 0-2",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-05"
-        },
-        {
-          "id": 559611,
-          "domicile": "Paris FC",
-          "exterieur": "Le Mans",
-          "heure": "2026-12-05T19:45:00Z",
-          "score": "0-0",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Paris FC",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Paris FC et Le Mans • ✅ Score : 0-0",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-05"
-        },
-        {
-          "id": 559603,
-          "domicile": "Troyes",
-          "exterieur": "Olympique Lyon",
-          "heure": "2026-12-06T14:00:00Z",
-          "score": "1-2",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Troyes",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Troyes et Olympique Lyon • ✅ Score : 1-2",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-06"
-        },
-        {
-          "id": 559608,
-          "domicile": "Stade Rennais",
-          "exterieur": "Brest",
-          "heure": "2026-12-06T16:15:00Z",
-          "score": "4-3",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Stade Rennais",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Stade Rennais et Brest • ✅ Score : 4-3",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-06"
-        },
-        {
-          "id": 559607,
-          "domicile": "Marseille",
-          "exterieur": "Nice",
-          "heure": "2026-12-06T19:45:00Z",
-          "score": "1-0",
-          "statut": "FINISHED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "VVDVV",
-            "buts_pour": 9,
-            "buts_contre": 4,
-            "matchs": 5
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 68,
-            "proba_nul": 5,
-            "proba_ext": 32,
-            "signal": "FORT",
-            "favori": "Marseille",
-            "proba_favori": 68
-          },
-          "analyse": "🎯 Marseille largement favori (68%) • 🔥 Marseille : VVDVV (4 victoires) • ✅ Score : 1-0",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-06"
-        },
-        {
-          "id": 559602,
-          "domicile": "Auxerre",
-          "exterieur": "Toulouse",
-          "heure": "2026-12-11T19:45:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Auxerre",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Auxerre et Toulouse",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-11"
-        },
-        {
-          "id": 559596,
-          "domicile": "PSG",
-          "exterieur": "Paris FC",
-          "heure": "2026-12-12T16:15:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "PSG",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre PSG et Paris FC",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-12"
-        },
-        {
-          "id": 559595,
-          "domicile": "Nice",
-          "exterieur": "RC Lens",
-          "heure": "2026-12-12T19:45:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Nice",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Nice et RC Lens",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-12"
-        },
-        {
-          "id": 559597,
-          "domicile": "Angers SCO",
-          "exterieur": "Strasbourg",
-          "heure": "2026-12-12T19:45:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "DDDDD",
-            "buts_pour": 3,
-            "buts_contre": 15,
-            "matchs": 5
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 49,
-            "proba_nul": 5,
-            "proba_ext": 51,
-            "signal": "RISQUÉ",
-            "favori": "Strasbourg",
-            "proba_favori": 51
-          },
-          "analyse": "⚖️ Très serré entre Angers SCO et Strasbourg • 🔥 Angers SCO : DDDDD (0 victoires)",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-12"
-        },
-        {
-          "id": 559598,
-          "domicile": "Brest",
-          "exterieur": "Troyes",
-          "heure": "2026-12-12T19:45:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Brest",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Brest et Troyes",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-12"
-        },
-        {
-          "id": 559599,
-          "domicile": "Le Havre",
-          "exterieur": "Le Mans",
-          "heure": "2026-12-12T19:45:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "oracle": {
-            "proba_dom": 54,
-            "proba_nul": 5,
-            "proba_ext": 46,
-            "signal": "RISQUÉ",
-            "favori": "Le Havre",
-            "proba_favori": 54
-          },
-          "analyse": "⚖️ Très serré entre Le Havre et Le Mans",
-          "meteo": "🌡️ 10°C couvert",
-          "ligue": "Ligue 1",
-          "date": "2026-12-12"
-        }
-      ],
+      "matchs": [],
       "hors_saison": false
     },
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 10°C nuageux",
+      "meteo": "🌡️ 2°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
