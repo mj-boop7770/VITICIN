@@ -1,5 +1,5 @@
 {
-  "total_matchs": 186,
+  "total_matchs": 191,
   "matchs": [
     {
       "id": 537408,
@@ -2628,7 +2628,77 @@
       "favori": "Marseille",
       "forme_dom": "VVDVV",
       "forme_ext": ""
+    },
+    {
+      "id": 560689,
+      "domicile": "Man City",
+      "exterieur": "Chelsea",
+      "score": "3-3",
+      "date": "2026-12-12",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 54,
+      "oracle_proba_ext": 46,
+      "favori": "Man City",
+      "forme_dom": "NVNDN",
+      "forme_ext": "DDVVN"
+    },
+    {
+      "id": 560682,
+      "domicile": "Sunderland",
+      "exterieur": "Nottingham",
+      "score": "2-2",
+      "date": "2026-12-13",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 55,
+      "oracle_proba_ext": 45,
+      "favori": "Sunderland",
+      "forme_dom": "NDDVN",
+      "forme_ext": ""
+    },
+    {
+      "id": 560685,
+      "domicile": "Brighton Hove",
+      "exterieur": "Everton",
+      "score": "2-1",
+      "date": "2026-12-13",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 61,
+      "oracle_proba_ext": 39,
+      "favori": "Brighton Hove",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560688,
+      "domicile": "Arsenal",
+      "exterieur": "Bournemouth",
+      "score": "4-1",
+      "date": "2026-12-13",
+      "ligue": "Premier League",
+      "oracle_signal": "MOYEN",
+      "oracle_proba_dom": 59,
+      "oracle_proba_ext": 41,
+      "favori": "Arsenal",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560687,
+      "domicile": "Coventry City",
+      "exterieur": "Aston Villa",
+      "score": "0-6",
+      "date": "2026-12-13",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 46,
+      "oracle_proba_ext": 54,
+      "favori": "Aston Villa",
+      "forme_dom": "",
+      "forme_ext": ""
     }
   ],
-  "derniere_maj": "2026-12-12"
+  "derniere_maj": "2026-12-13"
 }
