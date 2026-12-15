@@ -1,5 +1,5 @@
 {
-  "total_matchs": 191,
+  "total_matchs": 193,
   "matchs": [
     {
       "id": 537408,
@@ -2698,7 +2698,35 @@
       "favori": "Aston Villa",
       "forme_dom": "",
       "forme_ext": ""
+    },
+    {
+      "id": 560683,
+      "domicile": "Crystal Palace",
+      "exterieur": "Man United",
+      "score": "2-1",
+      "date": "2026-12-13",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 52,
+      "oracle_proba_ext": 48,
+      "favori": "Crystal Palace",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560684,
+      "domicile": "Hull City",
+      "exterieur": "Tottenham",
+      "score": "2-0",
+      "date": "2026-12-14",
+      "ligue": "Premier League",
+      "oracle_signal": "MOYEN",
+      "oracle_proba_dom": 57,
+      "oracle_proba_ext": 43,
+      "favori": "Hull City",
+      "forme_dom": "",
+      "forme_ext": ""
     }
   ],
-  "derniere_maj": "2026-12-13"
+  "derniere_maj": "2026-12-15"
 }
