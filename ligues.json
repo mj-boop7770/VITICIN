@@ -1,6 +1,13 @@
 {
-  "mise_a_jour": "2026-12-15T00:02:13Z",
+  "mise_a_jour": "2026-12-16T01:46:56Z",
   "news_globales": [
+    {
+      "titre": "Il dépasse Lionel Messi: Kylian Mbappé, buteur le plus prolifique du XXIe siècle avant 28 ans",
+      "description": "Kylian Mbappé est devenu, dimanche lors de la victoire du Real Madrid contre Osasuna (5-0), le buteur le plus prolifique du XXIe siècle avant 28 ans, un âge qu'il fêtera dans six jours.",
+      "source": "BFMTV",
+      "url": "https://rmcsport.bfmtv.com/football/kylian-mbappe/il-depasse-lionel-messi-kylian-mbappe-buteur-le-plus-prolifique-du-xx-ie-siecle-avant-28-ans_AV-202612140495.html",
+      "date": "2026-12-14"
+    },
     {
       "titre": "Joueurs qui travaillent, supporters lésés : en coupe de France, une programmation bancale pour Pontarlier-ASSE, \"ça ne changera rien à notre mentalité\"",
       "description": "Vendredi 18 décembre 2026, les joueurs du CA Pontarlier affronteront l'AS Saint-Etienne en 32e de finale de Coupe de France. Pour le club franc-comtois, la question de la programmation du match fait polémique. Les joueurs pontissaliens se disent \"lésés\", ces …",
@@ -14,20 +21,13 @@
       "source": "Le Dauphiné Libéré",
       "url": "https://www.ledauphine.com/skichrono/2026/12/11/il-faut-se-liberer-comment-les-bleus-tentent-d-apprehender-la-folle-ambiance-du-grand-bornand",
       "date": "2026-12-11"
-    },
-    {
-      "titre": "L'ancien capitaine de l'équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans",
-      "description": "Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d'une riche carrière.",
-      "source": "Franceinfo.fr",
-      "url": "https://www.franceinfo.fr/sports/foot/l-ancien-capitaine-de-l-equipe-de-france-de-football-hugo-lloris-annonce-sa-retraite-a-39-ans_8325819.html",
-      "date": "2026-12-11"
     }
   ],
   "ligues": [
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 16°C forte pluie",
+      "meteo": "🌡️ 14°C pluie modérée",
       "classement": [
         {
           "pos": 1,
@@ -842,7 +842,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 16°C forte pluie",
+          "meteo": "🌡️ 14°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -875,7 +875,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 16°C forte pluie",
+          "meteo": "🌡️ 14°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -908,7 +908,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 16°C forte pluie",
+          "meteo": "🌡️ 14°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -941,7 +941,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 16°C forte pluie",
+          "meteo": "🌡️ 14°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -974,7 +974,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 16°C forte pluie",
+          "meteo": "🌡️ 14°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -1719,7 +1719,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 18°C couvert",
+      "meteo": "🌡️ 1°C peu nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1728,7 +1728,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 5°C ciel dégagé",
+      "meteo": "🌡️ 4°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1737,7 +1737,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 11°C couvert",
+      "meteo": "🌡️ 10°C nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],

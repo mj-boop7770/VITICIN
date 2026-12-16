@@ -1,6 +1,13 @@
 {
-  "mise_a_jour": "2026-12-15T00:02:13Z",
+  "mise_a_jour": "2026-12-16T01:46:56Z",
   "news_globales": [
+    {
+      "titre": "Il dépasse Lionel Messi: Kylian Mbappé, buteur le plus prolifique du XXIe siècle avant 28 ans",
+      "description": "Kylian Mbappé est devenu, dimanche lors de la victoire du Real Madrid contre Osasuna (5-0), le buteur le plus prolifique du XXIe siècle avant 28 ans, un âge qu'il fêtera dans six jours.",
+      "source": "BFMTV",
+      "url": "https://rmcsport.bfmtv.com/football/kylian-mbappe/il-depasse-lionel-messi-kylian-mbappe-buteur-le-plus-prolifique-du-xx-ie-siecle-avant-28-ans_AV-202612140495.html",
+      "date": "2026-12-14"
+    },
     {
       "titre": "Joueurs qui travaillent, supporters lésés : en coupe de France, une programmation bancale pour Pontarlier-ASSE, \"ça ne changera rien à notre mentalité\"",
       "description": "Vendredi 18 décembre 2026, les joueurs du CA Pontarlier affronteront l'AS Saint-Etienne en 32e de finale de Coupe de France. Pour le club franc-comtois, la question de la programmation du match fait polémique. Les joueurs pontissaliens se disent \"lésés\", ces …",
@@ -13,13 +20,6 @@
       "description": "Hors du top 5 sur les deux sprints du Grand-Bornand jeudi et vendredi, les Bleus ont parfois subi l’atmosphère de cette Coupe du monde en France. Un apprentissage en vue des poursuites samedi (12h15 et 14h45) et surtout des Jeux olympiques en 2030.",
       "source": "Le Dauphiné Libéré",
       "url": "https://www.ledauphine.com/skichrono/2026/12/11/il-faut-se-liberer-comment-les-bleus-tentent-d-apprehender-la-folle-ambiance-du-grand-bornand",
-      "date": "2026-12-11"
-    },
-    {
-      "titre": "L'ancien capitaine de l'équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans",
-      "description": "Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d'une riche carrière.",
-      "source": "Franceinfo.fr",
-      "url": "https://www.franceinfo.fr/sports/foot/l-ancien-capitaine-de-l-equipe-de-france-de-football-hugo-lloris-annonce-sa-retraite-a-39-ans_8325819.html",
       "date": "2026-12-11"
     }
   ],
