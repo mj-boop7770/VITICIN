@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-16T01:46:56Z",
+  "mise_a_jour": "2026-12-16T16:32:11Z",
   "news_globales": [
     {
       "titre": "Il dépasse Lionel Messi: Kylian Mbappé, buteur le plus prolifique du XXIe siècle avant 28 ans",
@@ -27,7 +27,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 14°C pluie modérée",
+      "meteo": "🌡️ 4°C pluie modérée",
       "classement": [
         {
           "pos": 1,
@@ -842,7 +842,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 14°C pluie modérée",
+          "meteo": "🌡️ 4°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -875,7 +875,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 14°C pluie modérée",
+          "meteo": "🌡️ 4°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -908,7 +908,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 14°C pluie modérée",
+          "meteo": "🌡️ 4°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -941,7 +941,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 14°C pluie modérée",
+          "meteo": "🌡️ 4°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -974,7 +974,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 14°C pluie modérée",
+          "meteo": "🌡️ 4°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -984,7 +984,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 13°C couvert",
+      "meteo": "🌡️ 11°C pluie modérée",
       "classement": [
         {
           "pos": 1,
@@ -1379,7 +1379,7 @@
             "proba_favori": 62
           },
           "analyse": "🎯 Brighton Hove largement favori (62%) • 🔥 Brighton Hove : DDNNV (1 victoires) • 💪 Everton : DNDND (0 victoires) • ✅ Score : 2-1",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1412,7 +1412,7 @@
             "proba_favori": 59
           },
           "analyse": "⚡ Arsenal favori (59%) • 🔥 Arsenal : NNNDV (1 victoires) • 💪 Bournemouth : VVNDD (2 victoires) • ✅ Score : 4-1",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1445,7 +1445,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Coventry City et Aston Villa • 🔥 Coventry City : VDVDD (2 victoires) • ✅ Score : 0-6",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1478,7 +1478,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Crystal Palace et Man United • ✅ Score : 2-1",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1511,7 +1511,7 @@
             "proba_favori": 57
           },
           "analyse": "⚡ Hull City favori (57%) • ✅ Score : 2-0",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-14"
         },
@@ -1544,7 +1544,7 @@
             "proba_favori": 56
           },
           "analyse": "⚡ Brentford favori (56%)",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-19"
         },
@@ -1577,7 +1577,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Leeds United largement favori (61%)",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-19"
         },
@@ -1610,7 +1610,7 @@
             "proba_favori": 55
           },
           "analyse": "⚖️ Très serré entre Man City et Hull City",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-19"
         },
@@ -1643,7 +1643,7 @@
             "proba_favori": 57
           },
           "analyse": "⚡ Bournemouth favori (57%) • 🔥 Bournemouth : VVNDD (2 victoires) • 💪 Coventry City : VDVDD (2 victoires)",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-19"
         },
@@ -1676,7 +1676,7 @@
             "proba_favori": 59
           },
           "analyse": "⚡ Liverpool favori (59%)",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-19"
         },
@@ -1709,7 +1709,7 @@
             "proba_favori": 69
           },
           "analyse": "🎯 Brighton Hove largement favori (69%) • 🔥 Brighton Hove : DDNNV (1 victoires)",
-          "meteo": "🌡️ 13°C couvert",
+          "meteo": "🌡️ 11°C pluie modérée",
           "ligue": "Premier League",
           "date": "2026-12-20"
         }
@@ -1719,7 +1719,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 1°C peu nuageux",
+      "meteo": "🌡️ 5°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1728,7 +1728,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 4°C ciel dégagé",
+      "meteo": "🌡️ 11°C partiellement nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1737,7 +1737,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 10°C nuageux",
+      "meteo": "🌡️ 7°C peu nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1746,7 +1746,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 13°C couvert",
+      "meteo": "🌡️ 11°C pluie modérée",
       "classement": [],
       "buteurs": [],
       "matchs": [],
