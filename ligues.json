@@ -1,6 +1,13 @@
 {
-  "mise_a_jour": "2026-12-17T21:39:43Z",
+  "mise_a_jour": "2026-12-18T11:49:56Z",
   "news_globales": [
+    {
+      "titre": "Les joueurs de ce club de 5e division peuvent-ils créer l’exploit contre le PSG en Coupe de France ? “Le cadeau de Noël avant l’heure”",
+      "description": "Ils sont agent immobilier, menuisier, agriculteur, ingénieur, ou encore livreur… Les joueurs de la Saint-Pierre Milizac, club amateur de cinquième division, reçoivent le PSG ce samedi 19 décembre 2026. Et on ne parle que de ça dans la région. ...",
+      "source": "Lavenir.net",
+      "url": "https://www.lavenir.net/sports/football/2026/12/17/les-joueurs-de-ce-club-de-5e-division-peuvent-ils-creer-lexploit-contre-le-psg-en-coupe-de-france-le-cadeau-de-noel-avant-lheure-A4TLO6RWHVA4BLPD4XD4FR74GM/",
+      "date": "2026-12-17"
+    },
     {
       "titre": "\"Ça va être le feu\": les Girondins de retour à Chaban-Delmas, un match pour renouer avec l’histoire et l’identité bordelaises",
       "description": "Onze ans après avoir quitté leur enceinte historique, les Girondins de Bordeaux retrouvent Chaban-Delmas ce samedi 19 décembre, pour affronter les Croisés de Bayonne (20h) en Régional 1. Même au sixième échelon du foot français, cet éphémère retour aux source…",
@@ -27,7 +34,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 5°C peu nuageux",
+      "meteo": "🌡️ 3°C ciel dégagé",
       "classement": [
         {
           "pos": 1,
@@ -750,68 +757,7 @@
           "msg_elim": "Mathématiquement éliminé"
         }
       ],
-      "buteurs": [
-        {
-          "joueur": "Kylian Mbappé",
-          "equipe": "France",
-          "buts": 10,
-          "passes": 4
-        },
-        {
-          "joueur": "Lionel Messi",
-          "equipe": "Argentina",
-          "buts": 8,
-          "passes": 4
-        },
-        {
-          "joueur": "Erling Haaland",
-          "equipe": "Norway",
-          "buts": 7,
-          "passes": 0
-        },
-        {
-          "joueur": "Jude Bellingham",
-          "equipe": "England",
-          "buts": 7,
-          "passes": 1
-        },
-        {
-          "joueur": "Harry Kane",
-          "equipe": "England",
-          "buts": 6,
-          "passes": 1
-        },
-        {
-          "joueur": "Ousmane Dembélé",
-          "equipe": "France",
-          "buts": 6,
-          "passes": 2
-        },
-        {
-          "joueur": "Mikel Oyarzabal",
-          "equipe": "Spain",
-          "buts": 5,
-          "passes": 1
-        },
-        {
-          "joueur": "Julián Quiñones",
-          "equipe": "Mexico",
-          "buts": 4,
-          "passes": 1
-        },
-        {
-          "joueur": "Vinicius Junior",
-          "equipe": "Brazil",
-          "buts": 4,
-          "passes": 1
-        },
-        {
-          "joueur": "Ismaïla Sarr",
-          "equipe": "Senegal",
-          "buts": 4,
-          "passes": 1
-        }
-      ],
+      "buteurs": [],
       "matchs": [
         {
           "id": 537386,
@@ -842,7 +788,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 5°C peu nuageux",
+          "meteo": "🌡️ 3°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -875,7 +821,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 5°C peu nuageux",
+          "meteo": "🌡️ 3°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -908,7 +854,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 5°C peu nuageux",
+          "meteo": "🌡️ 3°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -941,7 +887,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 5°C peu nuageux",
+          "meteo": "🌡️ 3°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -974,7 +920,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 5°C peu nuageux",
+          "meteo": "🌡️ 3°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -984,7 +930,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 8°C nuageux",
+      "meteo": "🌡️ 10°C nuageux",
       "classement": [
         {
           "pos": 1,
@@ -1379,7 +1325,7 @@
             "proba_favori": 62
           },
           "analyse": "🎯 Brighton Hove largement favori (62%) • 🔥 Brighton Hove : DDNNV (1 victoires) • 💪 Everton : DNDND (0 victoires) • ✅ Score : 2-1",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1412,7 +1358,7 @@
             "proba_favori": 59
           },
           "analyse": "⚡ Arsenal favori (59%) • 🔥 Arsenal : NNNDV (1 victoires) • 💪 Bournemouth : VVNDD (2 victoires) • ✅ Score : 4-1",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1445,7 +1391,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Coventry City et Aston Villa • 🔥 Coventry City : VDVDD (2 victoires) • ✅ Score : 0-6",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1478,7 +1424,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Crystal Palace et Man United • ✅ Score : 2-1",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-13"
         },
@@ -1511,7 +1457,7 @@
             "proba_favori": 57
           },
           "analyse": "⚡ Hull City favori (57%) • ✅ Score : 2-0",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-14"
         },
@@ -1544,7 +1490,7 @@
             "proba_favori": 56
           },
           "analyse": "⚡ Brentford favori (56%)",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-19"
         },
@@ -1577,7 +1523,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Leeds United largement favori (61%)",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-19"
         },
@@ -1610,7 +1556,7 @@
             "proba_favori": 55
           },
           "analyse": "⚖️ Très serré entre Man City et Hull City",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-19"
         },
@@ -1643,7 +1589,7 @@
             "proba_favori": 57
           },
           "analyse": "⚡ Bournemouth favori (57%) • 🔥 Bournemouth : VVNDD (2 victoires) • 💪 Coventry City : VDVDD (2 victoires)",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-19"
         },
@@ -1676,7 +1622,7 @@
             "proba_favori": 59
           },
           "analyse": "⚡ Liverpool favori (59%)",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-19"
         },
@@ -1709,7 +1655,7 @@
             "proba_favori": 69
           },
           "analyse": "🎯 Brighton Hove largement favori (69%) • 🔥 Brighton Hove : DDNNV (1 victoires)",
-          "meteo": "🌡️ 8°C nuageux",
+          "meteo": "🌡️ 10°C nuageux",
           "ligue": "Premier League",
           "date": "2026-12-20"
         }
@@ -1719,7 +1665,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 9°C nuageux",
+      "meteo": "🌡️ 1°C brouillard",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1728,7 +1674,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 6°C ciel dégagé",
+      "meteo": "🌡️ 9°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1737,7 +1683,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 10°C nuageux",
+      "meteo": "🌡️ 11°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1746,7 +1692,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 8°C nuageux",
+      "meteo": "🌡️ 10°C nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
