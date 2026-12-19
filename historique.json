@@ -1,5 +1,5 @@
 {
-  "total_matchs": 193,
+  "total_matchs": 198,
   "matchs": [
     {
       "id": 537408,
@@ -2724,6 +2724,76 @@
       "oracle_proba_dom": 57,
       "oracle_proba_ext": 43,
       "favori": "Hull City",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560695,
+      "domicile": "Brentford",
+      "exterieur": "Newcastle",
+      "score": "1-4",
+      "date": "2026-12-19",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 49,
+      "oracle_proba_ext": 51,
+      "favori": "Newcastle",
+      "forme_dom": "VNNVD",
+      "forme_ext": "VVDVV"
+    },
+    {
+      "id": 560692,
+      "domicile": "Leeds United",
+      "exterieur": "Fulham",
+      "score": "3-0",
+      "date": "2026-12-19",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 69,
+      "oracle_proba_ext": 31,
+      "favori": "Leeds United",
+      "forme_dom": "VDVNV",
+      "forme_ext": "DNNDD"
+    },
+    {
+      "id": 560696,
+      "domicile": "Man City",
+      "exterieur": "Hull City",
+      "score": "2-1",
+      "date": "2026-12-19",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 63,
+      "oracle_proba_ext": 37,
+      "favori": "Man City",
+      "forme_dom": "VNDNV",
+      "forme_ext": ""
+    },
+    {
+      "id": 560698,
+      "domicile": "Bournemouth",
+      "exterieur": "Coventry City",
+      "score": "1-1",
+      "date": "2026-12-19",
+      "ligue": "Premier League",
+      "oracle_signal": "MOYEN",
+      "oracle_proba_dom": 56,
+      "oracle_proba_ext": 44,
+      "favori": "Bournemouth",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560700,
+      "domicile": "Liverpool",
+      "exterieur": "Tottenham",
+      "score": "2-1",
+      "date": "2026-12-19",
+      "ligue": "Premier League",
+      "oracle_signal": "MOYEN",
+      "oracle_proba_dom": 60,
+      "oracle_proba_ext": 40,
+      "favori": "Liverpool",
       "forme_dom": "",
       "forme_ext": ""
     }
