@@ -1,5 +1,5 @@
 {
-  "total_matchs": 198,
+  "total_matchs": 202,
   "matchs": [
     {
       "id": 537408,
@@ -2794,6 +2794,62 @@
       "oracle_proba_dom": 60,
       "oracle_proba_ext": 40,
       "favori": "Liverpool",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560693,
+      "domicile": "Brighton Hove",
+      "exterieur": "Ipswich Town",
+      "score": "4-0",
+      "date": "2026-12-20",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 74,
+      "oracle_proba_ext": 26,
+      "favori": "Brighton Hove",
+      "forme_dom": "DNNVV",
+      "forme_ext": "NDDDD"
+    },
+    {
+      "id": 560694,
+      "domicile": "Nottingham",
+      "exterieur": "Everton",
+      "score": "2-1",
+      "date": "2026-12-20",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 63,
+      "oracle_proba_ext": 37,
+      "favori": "Nottingham",
+      "forme_dom": "VNNNV",
+      "forme_ext": ""
+    },
+    {
+      "id": 560697,
+      "domicile": "Sunderland",
+      "exterieur": "Crystal Palace",
+      "score": "2-2",
+      "date": "2026-12-20",
+      "ligue": "Premier League",
+      "oracle_signal": "MOYEN",
+      "oracle_proba_dom": 56,
+      "oracle_proba_ext": 44,
+      "favori": "Sunderland",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560699,
+      "domicile": "Arsenal",
+      "exterieur": "Man United",
+      "score": "3-2",
+      "date": "2026-12-20",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 70,
+      "oracle_proba_ext": 30,
+      "favori": "Arsenal",
       "forme_dom": "",
       "forme_ext": ""
     }
