@@ -1,18 +1,18 @@
 {
-  "mise_a_jour": "2026-12-24T13:00:21Z",
+  "mise_a_jour": "2026-12-24T22:23:11Z",
   "news_globales": [
+    {
+      "titre": "992e but et un nouveau trophée: la chasse aux records continue pour Cristiano Ronaldo en Arabie Saoudite",
+      "description": "En finale de la Supercoupe d'Arabie saoudite, Cristiano Ronaldo a inscrit un but important pour mener son équipe vers le titre. Il en profite également pour se rapprocher du mythique cap des 1.000 buts.",
+      "source": "BFMTV",
+      "url": "https://rmcsport.bfmtv.com/football/saudi-pro-league/992e-but-et-un-nouveau-trophee-la-chasse-aux-records-continue-pour-cristiano-ronaldo-en-arabie-saoudite_AV-202612230579.html",
+      "date": "2026-12-23"
+    },
     {
       "titre": "Qui sera le meilleur buteur de la planète en 2026? Une grosse surprise reste possible",
       "description": "Harry Kane mène la course, mais deux joueurs sont encore capables de bouleverser le classement. Dont Ivan Toney. ...",
       "source": "Lavenir.net",
       "url": "https://www.lavenir.net/sports/football/2026/12/23/qui-sera-le-meilleur-buteur-de-la-planete-en-2026-une-grosse-surprise-reste-possible-T2F4L4RSKRFPBLT4YKAPKFMD4I/",
-      "date": "2026-12-23"
-    },
-    {
-      "titre": "Qui sera le meilleur buteur de la planète en 2026 ? Une grosse surprise reste possible",
-      "description": "Harry Kane mène la course, mais deux joueurs sont encore capables de bouleverser le classement. Dont Ivan Toney. ...",
-      "source": "dh.be",
-      "url": "https://www.dhnet.be/sports/football/europe/championnatsetrangers/2026/12/23/qui-sera-le-meilleur-buteur-de-la-planete-en-2026-une-grosse-surprise-reste-possible-7YKDTVBHQNEI3HDQZQTRI5TSXM/",
       "date": "2026-12-23"
     },
     {
@@ -41,7 +41,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 16°C forte pluie",
+      "meteo": "🌡️ 16°C brume",
       "classement": [
         {
           "pos": 1,
@@ -856,7 +856,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 16°C forte pluie",
+          "meteo": "🌡️ 16°C brume",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -889,7 +889,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 16°C forte pluie",
+          "meteo": "🌡️ 16°C brume",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -922,7 +922,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 16°C forte pluie",
+          "meteo": "🌡️ 16°C brume",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -955,7 +955,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 16°C forte pluie",
+          "meteo": "🌡️ 16°C brume",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -988,7 +988,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 16°C forte pluie",
+          "meteo": "🌡️ 16°C brume",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -998,7 +998,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 12°C couvert",
+      "meteo": "🌡️ 14°C couvert",
       "classement": [
         {
           "pos": 1,
@@ -1393,7 +1393,7 @@
             "proba_favori": 74
           },
           "analyse": "🎯 Brighton Hove largement favori (74%) • 🔥 Brighton Hove : DNNVV (2 victoires) • 💪 Ipswich Town : NDDDD (0 victoires) • ✅ Score : 4-0",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-20"
         },
@@ -1426,7 +1426,7 @@
             "proba_favori": 60
           },
           "analyse": "⚡ Nottingham favori (60%) • 🔥 Nottingham : VNNNV (2 victoires) • 💪 Everton : NDNDD (0 victoires) • ✅ Score : 2-1",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-20"
         },
@@ -1459,7 +1459,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Sunderland largement favori (61%) • 🔥 Sunderland : DDVNN (1 victoires) • ✅ Score : 2-2",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-20"
         },
@@ -1492,7 +1492,7 @@
             "proba_favori": 70
           },
           "analyse": "🎯 Arsenal largement favori (70%) • ✅ Score : 3-2",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-20"
         },
@@ -1525,7 +1525,7 @@
             "proba_favori": 50
           },
           "analyse": "⚖️ Très serré entre Chelsea et Aston Villa • ✅ Score : 0-2",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-21"
         },
@@ -1558,7 +1558,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Aston Villa et Leeds United",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1591,7 +1591,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Everton et Sunderland • 🔥 Everton : NDNDD (0 victoires) • 💪 Sunderland : DDVNN (1 victoires)",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1624,7 +1624,7 @@
             "proba_favori": 67
           },
           "analyse": "🎯 Brighton Hove largement favori (67%) • 💪 Brighton Hove : DNNVV (2 victoires)",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1657,7 +1657,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Tottenham et Bournemouth",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1690,7 +1690,7 @@
             "proba_favori": 62
           },
           "analyse": "🎯 Brentford largement favori (62%) • 🔥 Ipswich Town : NDDDD (0 victoires)",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1723,7 +1723,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Hull City et Liverpool",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 14°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         }
@@ -1733,7 +1733,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 6°C peu nuageux",
+      "meteo": "🌡️ 4°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1742,7 +1742,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 12°C ciel dégagé",
+      "meteo": "🌡️ 7°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1751,7 +1751,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 10°C peu nuageux",
+      "meteo": "🌡️ 10°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1760,7 +1760,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 12°C couvert",
+      "meteo": "🌡️ 14°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
