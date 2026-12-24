@@ -1,12 +1,19 @@
 {
-  "mise_a_jour": "2026-12-23T22:27:27Z",
+  "mise_a_jour": "2026-12-24T13:00:21Z",
   "news_globales": [
     {
-      "titre": "Une pluie de records mais pas de titre collectif en 2026: la nouvelle année contrastée de Kylian Mbappé",
-      "description": "Bien que moins prolifique qu'en 2025, Kylian Mbappé a une nouvelle fois affolé les compteurs statistiques en 2026. Une année civile marquée par des records, notamment durant la Coupe du monde, mais aussi entachée par des polémiques et l'absence de titre colle…",
-      "source": "BFMTV",
-      "url": "https://rmcsport.bfmtv.com/football/kylian-mbappe/une-pluie-de-records-mais-pas-de-titre-collectif-en-2026-la-nouvelle-annee-contrastee-de-kylian-mbappe_AV-202612210296.html",
-      "date": "2026-12-21"
+      "titre": "Qui sera le meilleur buteur de la planète en 2026? Une grosse surprise reste possible",
+      "description": "Harry Kane mène la course, mais deux joueurs sont encore capables de bouleverser le classement. Dont Ivan Toney. ...",
+      "source": "Lavenir.net",
+      "url": "https://www.lavenir.net/sports/football/2026/12/23/qui-sera-le-meilleur-buteur-de-la-planete-en-2026-une-grosse-surprise-reste-possible-T2F4L4RSKRFPBLT4YKAPKFMD4I/",
+      "date": "2026-12-23"
+    },
+    {
+      "titre": "Qui sera le meilleur buteur de la planète en 2026 ? Une grosse surprise reste possible",
+      "description": "Harry Kane mène la course, mais deux joueurs sont encore capables de bouleverser le classement. Dont Ivan Toney. ...",
+      "source": "dh.be",
+      "url": "https://www.dhnet.be/sports/football/europe/championnatsetrangers/2026/12/23/qui-sera-le-meilleur-buteur-de-la-planete-en-2026-une-grosse-surprise-reste-possible-7YKDTVBHQNEI3HDQZQTRI5TSXM/",
+      "date": "2026-12-23"
     },
     {
       "titre": "\"Ça va être le feu\": les Girondins de retour à Chaban-Delmas, un match pour renouer avec l’histoire et l’identité bordelaises",
@@ -34,7 +41,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 15°C couvert",
+      "meteo": "🌡️ 16°C forte pluie",
       "classement": [
         {
           "pos": 1,
@@ -849,7 +856,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 15°C couvert",
+          "meteo": "🌡️ 16°C forte pluie",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -882,7 +889,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 15°C couvert",
+          "meteo": "🌡️ 16°C forte pluie",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -915,7 +922,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 15°C couvert",
+          "meteo": "🌡️ 16°C forte pluie",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -948,7 +955,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 15°C couvert",
+          "meteo": "🌡️ 16°C forte pluie",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -981,7 +988,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 15°C couvert",
+          "meteo": "🌡️ 16°C forte pluie",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -1726,7 +1733,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 18°C nuageux",
+      "meteo": "🌡️ 6°C peu nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1735,7 +1742,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 5°C ciel dégagé",
+      "meteo": "🌡️ 12°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1744,7 +1751,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 8°C nuageux",
+      "meteo": "🌡️ 10°C peu nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
