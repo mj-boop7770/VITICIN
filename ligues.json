@@ -1,6 +1,13 @@
 {
-  "mise_a_jour": "2026-12-24T22:23:11Z",
+  "mise_a_jour": "2026-12-25T12:53:52Z",
   "news_globales": [
+    {
+      "titre": "La nouvelle vie de Bernd Thijs à Tel-Aviv où le football ne s’arrête pas: \"Le Maccabi, c’est l’Anderlecht d’Israël\"",
+      "description": "L’ancien milieu savoure les ambiances folles : “C’est comme en Turquie ou en Argentine.” ...",
+      "source": "Lavenir.net",
+      "url": "https://www.lavenir.net/sports/football/2026/12/24/la-nouvelle-vie-de-bernd-thijs-a-tel-aviv-ou-le-football-ne-sarrete-pas-le-maccabi-cest-landerlecht-disrael-FNXYOKN2ZRCMFEWUJRJIC5PWAQ/",
+      "date": "2026-12-24"
+    },
     {
       "titre": "992e but et un nouveau trophée: la chasse aux records continue pour Cristiano Ronaldo en Arabie Saoudite",
       "description": "En finale de la Supercoupe d'Arabie saoudite, Cristiano Ronaldo a inscrit un but important pour mener son équipe vers le titre. Il en profite également pour se rapprocher du mythique cap des 1.000 buts.",
@@ -21,27 +28,13 @@
       "source": "BFMTV",
       "url": "https://rmcsport.bfmtv.com/football/ca-va-etre-le-feu-les-girondins-de-retour-a-chaban-delmas-un-match-pour-renouer-avec-l-histoire-et-l-identite-bordelaises_AV-202612160033.html",
       "date": "2026-12-16"
-    },
-    {
-      "titre": "Joueurs qui travaillent, supporters lésés : en coupe de France, une programmation bancale pour Pontarlier-ASSE, \"ça ne changera rien à notre mentalité\"",
-      "description": "Vendredi 18 décembre 2026, les joueurs du CA Pontarlier affronteront l'AS Saint-Etienne en 32e de finale de Coupe de France. Pour le club franc-comtois, la question de la programmation du match fait polémique. Les joueurs pontissaliens se disent \"lésés\", ces …",
-      "source": "Franceinfo.fr",
-      "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/doubs/pontarlier/joueurs-qui-travaillent-supporters-leses-en-coupe-de-france-une-programmation-bancale-pour-pontarlier-asse-ca-ne-changera-rien-a-notre-mentalite-3463100.html",
-      "date": "2026-12-12"
-    },
-    {
-      "titre": "Biathlon - Coupe du monde. « Il faut se libérer » : comment les Bleus tentent d'appréhender la folle ambiance du Grand-Bornand",
-      "description": "Hors du top 5 sur les deux sprints du Grand-Bornand jeudi et vendredi, les Bleus ont parfois subi l’atmosphère de cette Coupe du monde en France. Un apprentissage en vue des poursuites samedi (12h15 et 14h45) et surtout des Jeux olympiques en 2030.",
-      "source": "Le Dauphiné Libéré",
-      "url": "https://www.ledauphine.com/skichrono/2026/12/11/il-faut-se-liberer-comment-les-bleus-tentent-d-apprehender-la-folle-ambiance-du-grand-bornand",
-      "date": "2026-12-11"
     }
   ],
   "ligues": [
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 16°C brume",
+      "meteo": "🌡️ 5°C légère pluie",
       "classement": [
         {
           "pos": 1,
@@ -856,7 +849,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 16°C brume",
+          "meteo": "🌡️ 5°C légère pluie",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -889,7 +882,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 16°C brume",
+          "meteo": "🌡️ 5°C légère pluie",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -922,7 +915,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 16°C brume",
+          "meteo": "🌡️ 5°C légère pluie",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -955,7 +948,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 16°C brume",
+          "meteo": "🌡️ 5°C légère pluie",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -988,7 +981,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 16°C brume",
+          "meteo": "🌡️ 5°C légère pluie",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -998,7 +991,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 14°C couvert",
+      "meteo": "🌡️ 13°C couvert",
       "classement": [
         {
           "pos": 1,
@@ -1393,7 +1386,7 @@
             "proba_favori": 74
           },
           "analyse": "🎯 Brighton Hove largement favori (74%) • 🔥 Brighton Hove : DNNVV (2 victoires) • 💪 Ipswich Town : NDDDD (0 victoires) • ✅ Score : 4-0",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-20"
         },
@@ -1426,7 +1419,7 @@
             "proba_favori": 60
           },
           "analyse": "⚡ Nottingham favori (60%) • 🔥 Nottingham : VNNNV (2 victoires) • 💪 Everton : NDNDD (0 victoires) • ✅ Score : 2-1",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-20"
         },
@@ -1459,7 +1452,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Sunderland largement favori (61%) • 🔥 Sunderland : DDVNN (1 victoires) • ✅ Score : 2-2",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-20"
         },
@@ -1492,7 +1485,7 @@
             "proba_favori": 70
           },
           "analyse": "🎯 Arsenal largement favori (70%) • ✅ Score : 3-2",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-20"
         },
@@ -1525,7 +1518,7 @@
             "proba_favori": 50
           },
           "analyse": "⚖️ Très serré entre Chelsea et Aston Villa • ✅ Score : 0-2",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-21"
         },
@@ -1558,7 +1551,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Aston Villa et Leeds United",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1591,7 +1584,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Everton et Sunderland • 🔥 Everton : NDNDD (0 victoires) • 💪 Sunderland : DDVNN (1 victoires)",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1624,7 +1617,7 @@
             "proba_favori": 67
           },
           "analyse": "🎯 Brighton Hove largement favori (67%) • 💪 Brighton Hove : DNNVV (2 victoires)",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1657,7 +1650,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Tottenham et Bournemouth",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1690,7 +1683,7 @@
             "proba_favori": 62
           },
           "analyse": "🎯 Brentford largement favori (62%) • 🔥 Ipswich Town : NDDDD (0 victoires)",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1723,7 +1716,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Hull City et Liverpool",
-          "meteo": "🌡️ 14°C couvert",
+          "meteo": "🌡️ 13°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         }
@@ -1733,7 +1726,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 4°C ciel dégagé",
+      "meteo": "🌡️ -4°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1742,7 +1735,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 7°C ciel dégagé",
+      "meteo": "🌡️ 13°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1751,7 +1744,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 10°C ciel dégagé",
+      "meteo": "🌡️ 11°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1760,7 +1753,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 14°C couvert",
+      "meteo": "🌡️ 13°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
