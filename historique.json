@@ -1,5 +1,5 @@
 {
-  "total_matchs": 223,
+  "total_matchs": 224,
   "matchs": [
     {
       "id": 537408,
@@ -3146,7 +3146,21 @@
       "favori": "Liverpool",
       "forme_dom": "",
       "forme_ext": ""
+    },
+    {
+      "id": 560707,
+      "domicile": "Newcastle",
+      "exterieur": "Man City",
+      "score": "1-2",
+      "date": "2026-12-26",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 47,
+      "oracle_proba_ext": 53,
+      "favori": "Man City",
+      "forme_dom": "",
+      "forme_ext": ""
     }
   ],
-  "derniere_maj": "2026-12-26"
+  "derniere_maj": "2026-12-27"
 }
