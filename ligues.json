@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-27T21:44:43Z",
+  "mise_a_jour": "2026-12-28T15:15:25Z",
   "news_globales": [
     {
       "titre": "La nouvelle vie de Bernd Thijs à Tel-Aviv où le football ne s’arrête pas: \"Le Maccabi, c’est l’Anderlecht d’Israël\"",
@@ -7,20 +7,13 @@
       "source": "Lavenir.net",
       "url": "https://www.lavenir.net/sports/football/2026/12/24/la-nouvelle-vie-de-bernd-thijs-a-tel-aviv-ou-le-football-ne-sarrete-pas-le-maccabi-cest-landerlecht-disrael-FNXYOKN2ZRCMFEWUJRJIC5PWAQ/",
       "date": "2026-12-24"
-    },
-    {
-      "titre": "992e but et un nouveau trophée: la chasse aux records continue pour Cristiano Ronaldo en Arabie Saoudite",
-      "description": "En finale de la Supercoupe d'Arabie saoudite, Cristiano Ronaldo a inscrit un but important pour mener son équipe vers le titre. Il en profite également pour se rapprocher du mythique cap des 1.000 buts.",
-      "source": "BFMTV",
-      "url": "https://rmcsport.bfmtv.com/football/saudi-pro-league/992e-but-et-un-nouveau-trophee-la-chasse-aux-records-continue-pour-cristiano-ronaldo-en-arabie-saoudite_AV-202612230579.html",
-      "date": "2026-12-23"
     }
   ],
   "ligues": [
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 7°C peu nuageux",
+      "meteo": "🌡️ 7°C pluie modérée",
       "classement": [
         {
           "pos": 1,
@@ -743,7 +736,68 @@
           "msg_elim": "Mathématiquement éliminé"
         }
       ],
-      "buteurs": [],
+      "buteurs": [
+        {
+          "joueur": "Kylian Mbappé",
+          "equipe": "France",
+          "buts": 10,
+          "passes": 4
+        },
+        {
+          "joueur": "Lionel Messi",
+          "equipe": "Argentina",
+          "buts": 8,
+          "passes": 4
+        },
+        {
+          "joueur": "Erling Haaland",
+          "equipe": "Norway",
+          "buts": 7,
+          "passes": 0
+        },
+        {
+          "joueur": "Jude Bellingham",
+          "equipe": "England",
+          "buts": 7,
+          "passes": 1
+        },
+        {
+          "joueur": "Harry Kane",
+          "equipe": "England",
+          "buts": 6,
+          "passes": 1
+        },
+        {
+          "joueur": "Ousmane Dembélé",
+          "equipe": "France",
+          "buts": 6,
+          "passes": 2
+        },
+        {
+          "joueur": "Mikel Oyarzabal",
+          "equipe": "Spain",
+          "buts": 5,
+          "passes": 1
+        },
+        {
+          "joueur": "Julián Quiñones",
+          "equipe": "Mexico",
+          "buts": 4,
+          "passes": 1
+        },
+        {
+          "joueur": "Vinicius Junior",
+          "equipe": "Brazil",
+          "buts": 4,
+          "passes": 1
+        },
+        {
+          "joueur": "Ismaïla Sarr",
+          "equipe": "Senegal",
+          "buts": 4,
+          "passes": 1
+        }
+      ],
       "matchs": [
         {
           "id": 537386,
@@ -774,7 +828,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 7°C peu nuageux",
+          "meteo": "🌡️ 7°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -807,7 +861,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 7°C peu nuageux",
+          "meteo": "🌡️ 7°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -840,7 +894,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 7°C peu nuageux",
+          "meteo": "🌡️ 7°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -873,7 +927,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 7°C peu nuageux",
+          "meteo": "🌡️ 7°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -906,7 +960,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 7°C peu nuageux",
+          "meteo": "🌡️ 7°C pluie modérée",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -916,7 +970,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 12°C couvert",
+      "meteo": "🌡️ 11°C couvert",
       "classement": [
         {
           "pos": 1,
@@ -1219,7 +1273,68 @@
           "msg_elim": "Mathématiquement éliminé"
         }
       ],
-      "buteurs": [],
+      "buteurs": [
+        {
+          "joueur": "Erling Haaland",
+          "equipe": "Man City",
+          "buts": 16,
+          "passes": 1
+        },
+        {
+          "joueur": "Nicolas Jackson",
+          "equipe": "Aston Villa",
+          "buts": 10,
+          "passes": 1
+        },
+        {
+          "joueur": "Dominic Calvert-Lewin",
+          "equipe": "Leeds United",
+          "buts": 9,
+          "passes": 2
+        },
+        {
+          "joueur": "João Pedro",
+          "equipe": "Chelsea",
+          "buts": 8,
+          "passes": 3
+        },
+        {
+          "joueur": "Harvey Barnes",
+          "equipe": "Newcastle",
+          "buts": 8,
+          "passes": 3
+        },
+        {
+          "joueur": "Alysson",
+          "equipe": "Aston Villa",
+          "buts": 8,
+          "passes": 0
+        },
+        {
+          "joueur": "Kai Havertz",
+          "equipe": "Arsenal",
+          "buts": 7,
+          "passes": 1
+        },
+        {
+          "joueur": "Thierno Barry",
+          "equipe": "Everton",
+          "buts": 7,
+          "passes": 2
+        },
+        {
+          "joueur": "Alexander Isak",
+          "equipe": "Liverpool",
+          "buts": 7,
+          "passes": 0
+        },
+        {
+          "joueur": "Bruno Fernandes",
+          "equipe": "Man United",
+          "buts": 7,
+          "passes": 5
+        }
+      ],
       "matchs": [
         {
           "id": 560710,
@@ -1250,7 +1365,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Hull City et Liverpool • 🔥 Hull City : NVVDN (2 victoires) • 💪 Liverpool : DDNVN (1 victoires) • ✅ Score : 1-1",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1283,7 +1398,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Newcastle et Man City • 🔥 Newcastle : VDVVD (3 victoires) • 💪 Man City : NDNVV (2 victoires) • ✅ Score : 1-2",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1316,7 +1431,7 @@
             "proba_favori": 62
           },
           "analyse": "🎯 Chelsea largement favori (62%) • 🔥 Coventry City : VDDND (1 victoires) • 💪 Chelsea : VVNDV (3 victoires) • ✅ Score : 1-3",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-27"
         },
@@ -1349,7 +1464,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Man United et Nottingham • ✅ Score : 2-0",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-27"
         },
@@ -1382,7 +1497,7 @@
             "proba_favori": 64
           },
           "analyse": "🎯 Arsenal largement favori (64%) • ✅ Score : 1-1",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-27"
         },
@@ -1401,21 +1516,21 @@
             "matchs": 5
           },
           "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
+            "forme": "DVNVD",
+            "buts_pour": 5,
+            "buts_contre": 5,
+            "matchs": 5
           },
           "oracle": {
-            "proba_dom": 58,
+            "proba_dom": 51,
             "proba_nul": 5,
-            "proba_ext": 42,
-            "signal": "MOYEN",
+            "proba_ext": 49,
+            "signal": "RISQUÉ",
             "favori": "Hull City",
-            "proba_favori": 58
+            "proba_favori": 51
           },
-          "analyse": "⚡ Hull City favori (58%) • 🔥 Hull City : NVVDN (2 victoires)",
-          "meteo": "🌡️ 12°C couvert",
+          "analyse": "⚖️ Très serré entre Hull City et Leeds United • 🔥 Hull City : NVVDN (2 victoires) • 💪 Leeds United : DVNVD (2 victoires)",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-29"
         },
@@ -1428,10 +1543,10 @@
           "statut": "TIMED",
           "groupe": "",
           "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
+            "forme": "NNDDV",
+            "buts_pour": 4,
+            "buts_contre": 6,
+            "matchs": 5
           },
           "stats_ext": {
             "forme": "",
@@ -1440,15 +1555,15 @@
             "matchs": 0
           },
           "oracle": {
-            "proba_dom": 46,
+            "proba_dom": 50,
             "proba_nul": 5,
-            "proba_ext": 54,
+            "proba_ext": 50,
             "signal": "RISQUÉ",
             "favori": "Brighton Hove",
-            "proba_favori": 54
+            "proba_favori": 50
           },
-          "analyse": "⚖️ Très serré entre Tottenham et Brighton Hove",
-          "meteo": "🌡️ 12°C couvert",
+          "analyse": "⚖️ Très serré entre Tottenham et Brighton Hove • 🔥 Tottenham : NNDDV (1 victoires)",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-29"
         },
@@ -1481,7 +1596,7 @@
             "proba_favori": 64
           },
           "analyse": "🎯 Man City largement favori (64%) • 💪 Man City : NDNVV (2 victoires)",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-29"
         },
@@ -1514,7 +1629,7 @@
             "proba_favori": 63
           },
           "analyse": "🎯 Arsenal largement favori (63%)",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1547,7 +1662,7 @@
             "proba_favori": 53
           },
           "analyse": "⚖️ Très serré entre Coventry City et Brentford • 🔥 Coventry City : VDDND (1 victoires)",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1580,7 +1695,7 @@
             "proba_favori": 65
           },
           "analyse": "🎯 Newcastle largement favori (65%) • 🔥 Newcastle : VDVVD (3 victoires)",
-          "meteo": "🌡️ 12°C couvert",
+          "meteo": "🌡️ 11°C couvert",
           "ligue": "Premier League",
           "date": "2026-12-30"
         }
@@ -1590,7 +1705,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 5°C brume",
+      "meteo": "🌡️ 6°C peu nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1599,7 +1714,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 10°C ciel dégagé",
+      "meteo": "🌡️ 15°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1608,7 +1723,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 10°C couvert",
+      "meteo": "🌡️ 11°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1617,7 +1732,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 12°C couvert",
+      "meteo": "🌡️ 11°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
