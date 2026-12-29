@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-29T01:23:50Z",
+  "mise_a_jour": "2026-12-29T14:19:16Z",
   "news_globales": [
     {
       "titre": "La nouvelle vie de Bernd Thijs à Tel-Aviv où le football ne s’arrête pas: \"Le Maccabi, c’est l’Anderlecht d’Israël\"",
@@ -13,7 +13,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 6°C couvert",
+      "meteo": "🌡️ 5°C ciel dégagé",
       "classement": [
         {
           "pos": 1,
@@ -828,7 +828,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 6°C couvert",
+          "meteo": "🌡️ 5°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -861,7 +861,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 6°C couvert",
+          "meteo": "🌡️ 5°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -894,7 +894,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 6°C couvert",
+          "meteo": "🌡️ 5°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -927,7 +927,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 6°C couvert",
+          "meteo": "🌡️ 5°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -960,7 +960,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 6°C couvert",
+          "meteo": "🌡️ 5°C ciel dégagé",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -970,7 +970,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 6°C nuageux",
+      "meteo": "🌡️ 12°C légère pluie",
       "classement": [
         {
           "pos": 1,
@@ -1365,7 +1365,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Hull City et Liverpool • 🔥 Hull City : NVVDN (2 victoires) • 💪 Liverpool : DDNVN (1 victoires) • ✅ Score : 1-1",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1398,7 +1398,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Newcastle et Man City • 🔥 Newcastle : VDVVD (3 victoires) • 💪 Man City : NDNVV (2 victoires) • ✅ Score : 1-2",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-26"
         },
@@ -1431,7 +1431,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Coventry City et Chelsea • 🔥 Coventry City : VDDND (1 victoires) • ✅ Score : 1-3",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-27"
         },
@@ -1464,7 +1464,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Man United et Nottingham • ✅ Score : 2-0",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-27"
         },
@@ -1497,7 +1497,7 @@
             "proba_favori": 64
           },
           "analyse": "🎯 Arsenal largement favori (64%) • ✅ Score : 1-1",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-27"
         },
@@ -1530,7 +1530,7 @@
             "proba_favori": 58
           },
           "analyse": "⚡ Hull City favori (58%) • 🔥 Hull City : NVVDN (2 victoires)",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-29"
         },
@@ -1563,7 +1563,7 @@
             "proba_favori": 54
           },
           "analyse": "⚖️ Très serré entre Tottenham et Brighton Hove",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-29"
         },
@@ -1596,7 +1596,7 @@
             "proba_favori": 64
           },
           "analyse": "🎯 Man City largement favori (64%) • 💪 Man City : NDNVV (2 victoires)",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-29"
         },
@@ -1629,7 +1629,7 @@
             "proba_favori": 63
           },
           "analyse": "🎯 Arsenal largement favori (63%)",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1662,7 +1662,7 @@
             "proba_favori": 53
           },
           "analyse": "⚖️ Très serré entre Coventry City et Brentford • 🔥 Coventry City : VDDND (1 victoires)",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1695,7 +1695,7 @@
             "proba_favori": 65
           },
           "analyse": "🎯 Newcastle largement favori (65%) • 🔥 Newcastle : VDVVD (3 victoires)",
-          "meteo": "🌡️ 6°C nuageux",
+          "meteo": "🌡️ 12°C légère pluie",
           "ligue": "Premier League",
           "date": "2026-12-30"
         }
@@ -1705,309 +1705,8 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 6°C couvert",
-      "classement": [
-        {
-          "pos": 1,
-          "equipe": "Lazio",
-          "team_id": 110,
-          "pts": 42,
-          "j": 16,
-          "g": 13,
-          "n": 3,
-          "p": 0,
-          "bp": 40,
-          "bc": 15,
-          "groupe": "Matchday",
-          "elim": false,
-          "msg_elim": ""
-        },
-        {
-          "pos": 2,
-          "equipe": "Inter",
-          "team_id": 108,
-          "pts": 37,
-          "j": 16,
-          "g": 11,
-          "n": 4,
-          "p": 1,
-          "bp": 48,
-          "bc": 25,
-          "groupe": "Matchday",
-          "elim": false,
-          "msg_elim": ""
-        },
-        {
-          "pos": 3,
-          "equipe": "Milan",
-          "team_id": 98,
-          "pts": 35,
-          "j": 16,
-          "g": 10,
-          "n": 5,
-          "p": 1,
-          "bp": 32,
-          "bc": 16,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 4,
-          "equipe": "Roma",
-          "team_id": 100,
-          "pts": 33,
-          "j": 16,
-          "g": 10,
-          "n": 3,
-          "p": 3,
-          "bp": 41,
-          "bc": 17,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 5,
-          "equipe": "Como 1907",
-          "team_id": 7397,
-          "pts": 33,
-          "j": 16,
-          "g": 10,
-          "n": 3,
-          "p": 3,
-          "bp": 26,
-          "bc": 14,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 6,
-          "equipe": "Juventus",
-          "team_id": 109,
-          "pts": 27,
-          "j": 16,
-          "g": 8,
-          "n": 3,
-          "p": 5,
-          "bp": 27,
-          "bc": 17,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 7,
-          "equipe": "Frosinone",
-          "team_id": 470,
-          "pts": 27,
-          "j": 16,
-          "g": 8,
-          "n": 3,
-          "p": 5,
-          "bp": 37,
-          "bc": 32,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 8,
-          "equipe": "Bologna",
-          "team_id": 103,
-          "pts": 25,
-          "j": 16,
-          "g": 7,
-          "n": 4,
-          "p": 5,
-          "bp": 22,
-          "bc": 18,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 9,
-          "equipe": "Atalanta",
-          "team_id": 102,
-          "pts": 23,
-          "j": 16,
-          "g": 6,
-          "n": 5,
-          "p": 5,
-          "bp": 30,
-          "bc": 29,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 10,
-          "equipe": "Napoli",
-          "team_id": 113,
-          "pts": 21,
-          "j": 16,
-          "g": 5,
-          "n": 6,
-          "p": 5,
-          "bp": 22,
-          "bc": 18,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 11,
-          "equipe": "Torino",
-          "team_id": 586,
-          "pts": 19,
-          "j": 16,
-          "g": 5,
-          "n": 4,
-          "p": 7,
-          "bp": 22,
-          "bc": 25,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 12,
-          "equipe": "Monza",
-          "team_id": 5911,
-          "pts": 19,
-          "j": 16,
-          "g": 6,
-          "n": 1,
-          "p": 9,
-          "bp": 26,
-          "bc": 31,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 13,
-          "equipe": "Cagliari",
-          "team_id": 104,
-          "pts": 17,
-          "j": 16,
-          "g": 5,
-          "n": 2,
-          "p": 9,
-          "bp": 11,
-          "bc": 22,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 14,
-          "equipe": "Genoa",
-          "team_id": 107,
-          "pts": 17,
-          "j": 16,
-          "g": 5,
-          "n": 2,
-          "p": 9,
-          "bp": 15,
-          "bc": 27,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 15,
-          "equipe": "Sassuolo",
-          "team_id": 471,
-          "pts": 15,
-          "j": 16,
-          "g": 4,
-          "n": 3,
-          "p": 9,
-          "bp": 22,
-          "bc": 34,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 16,
-          "equipe": "Lecce",
-          "team_id": 5890,
-          "pts": 13,
-          "j": 16,
-          "g": 4,
-          "n": 1,
-          "p": 11,
-          "bp": 15,
-          "bc": 33,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 17,
-          "equipe": "Fiorentina",
-          "team_id": 99,
-          "pts": 12,
-          "j": 16,
-          "g": 3,
-          "n": 3,
-          "p": 10,
-          "bp": 21,
-          "bc": 34,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 18,
-          "equipe": "Udinese",
-          "team_id": 115,
-          "pts": 12,
-          "j": 16,
-          "g": 3,
-          "n": 3,
-          "p": 10,
-          "bp": 18,
-          "bc": 33,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 19,
-          "equipe": "Venezia FC",
-          "team_id": 454,
-          "pts": 11,
-          "j": 16,
-          "g": 3,
-          "n": 2,
-          "p": 11,
-          "bp": 11,
-          "bc": 28,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 20,
-          "equipe": "Parma",
-          "team_id": 112,
-          "pts": 11,
-          "j": 16,
-          "g": 3,
-          "n": 2,
-          "p": 11,
-          "bp": 12,
-          "bc": 30,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        }
-      ],
+      "meteo": "🌡️ 3°C couvert",
+      "classement": [],
       "buteurs": [],
       "matchs": [],
       "hors_saison": false
@@ -2015,7 +1714,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 6°C ciel dégagé",
+      "meteo": "🌡️ 16°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -2024,7 +1723,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 9°C couvert",
+      "meteo": "🌡️ 11°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -2033,7 +1732,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 6°C nuageux",
+      "meteo": "🌡️ 12°C légère pluie",
       "classement": [],
       "buteurs": [],
       "matchs": [],
