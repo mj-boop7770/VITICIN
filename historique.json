@@ -1,5 +1,5 @@
 {
-  "total_matchs": 230,
+  "total_matchs": 235,
   "matchs": [
     {
       "id": 537408,
@@ -3242,6 +3242,76 @@
       "oracle_proba_dom": 43,
       "oracle_proba_ext": 57,
       "favori": "Man City",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560715,
+      "domicile": "Newcastle",
+      "exterieur": "Nottingham",
+      "score": "2-2",
+      "date": "2026-12-30",
+      "ligue": "Premier League",
+      "oracle_signal": "MOYEN",
+      "oracle_proba_dom": 57,
+      "oracle_proba_ext": 43,
+      "favori": "Newcastle",
+      "forme_dom": "DVVDN",
+      "forme_ext": "NNVDN"
+    },
+    {
+      "id": 560717,
+      "domicile": "Man United",
+      "exterieur": "Sunderland",
+      "score": "2-0",
+      "date": "2026-12-30",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 53,
+      "oracle_proba_ext": 47,
+      "favori": "Man United",
+      "forme_dom": "NDDVV",
+      "forme_ext": "VNNVD"
+    },
+    {
+      "id": 560721,
+      "domicile": "Crystal Palace",
+      "exterieur": "Bournemouth",
+      "score": "0-2",
+      "date": "2026-12-30",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 52,
+      "oracle_proba_ext": 48,
+      "favori": "Crystal Palace",
+      "forme_dom": "NVNND",
+      "forme_ext": ""
+    },
+    {
+      "id": 560714,
+      "domicile": "Aston Villa",
+      "exterieur": "Liverpool",
+      "score": "2-5",
+      "date": "2026-12-30",
+      "ligue": "Premier League",
+      "oracle_signal": "RISQUÉ",
+      "oracle_proba_dom": 49,
+      "oracle_proba_ext": 51,
+      "favori": "Liverpool",
+      "forme_dom": "",
+      "forme_ext": ""
+    },
+    {
+      "id": 560718,
+      "domicile": "Ipswich Town",
+      "exterieur": "Chelsea",
+      "score": "0-4",
+      "date": "2026-12-30",
+      "ligue": "Premier League",
+      "oracle_signal": "FORT",
+      "oracle_proba_dom": 39,
+      "oracle_proba_ext": 61,
+      "favori": "Chelsea",
       "forme_dom": "",
       "forme_ext": ""
     }
