@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2027-01-01T14:16:48Z",
+  "mise_a_jour": "2027-01-01T23:04:23Z",
   "news_globales": [
     {
       "titre": "”L’ambiance est digne d’un stade de foot” : pourquoi le cyclo-cross séduit de plus en plus de spectateurs wallons",
@@ -20,7 +20,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 2°C ciel dégagé",
+      "meteo": "🌡️ 5°C couvert",
       "classement": [
         {
           "pos": 1,
@@ -835,7 +835,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 2°C ciel dégagé",
+          "meteo": "🌡️ 5°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -868,7 +868,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 2°C ciel dégagé",
+          "meteo": "🌡️ 5°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -901,7 +901,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 2°C ciel dégagé",
+          "meteo": "🌡️ 5°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -934,7 +934,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 2°C ciel dégagé",
+          "meteo": "🌡️ 5°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -967,7 +967,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 2°C ciel dégagé",
+          "meteo": "🌡️ 5°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -977,7 +977,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 3°C légère pluie",
+      "meteo": "🌡️ 2°C peu nuageux",
       "classement": [
         {
           "pos": 1,
@@ -1026,6 +1026,21 @@
         },
         {
           "pos": 4,
+          "equipe": "Leeds United",
+          "team_id": 341,
+          "pts": 33,
+          "j": 19,
+          "g": 9,
+          "n": 6,
+          "p": 4,
+          "bp": 30,
+          "bc": 15,
+          "groupe": "Matchday",
+          "elim": true,
+          "msg_elim": "Mathématiquement éliminé"
+        },
+        {
+          "pos": 5,
           "equipe": "Liverpool",
           "team_id": 64,
           "pts": 33,
@@ -1035,21 +1050,6 @@
           "p": 3,
           "bp": 29,
           "bc": 19,
-          "groupe": "Matchday",
-          "elim": true,
-          "msg_elim": "Mathématiquement éliminé"
-        },
-        {
-          "pos": 5,
-          "equipe": "Leeds United",
-          "team_id": 341,
-          "pts": 30,
-          "j": 18,
-          "g": 8,
-          "n": 6,
-          "p": 4,
-          "bp": 27,
-          "bc": 14,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
@@ -1179,12 +1179,12 @@
           "equipe": "Everton",
           "team_id": 62,
           "pts": 19,
-          "j": 18,
+          "j": 19,
           "g": 4,
           "n": 7,
-          "p": 7,
-          "bp": 18,
-          "bc": 25,
+          "p": 8,
+          "bp": 19,
+          "bc": 28,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
@@ -1290,8 +1290,8 @@
         {
           "joueur": "Dominic Calvert-Lewin",
           "equipe": "Leeds United",
-          "buts": 10,
-          "passes": 2
+          "buts": 11,
+          "passes": 3
         },
         {
           "joueur": "Harvey Barnes",
@@ -1372,7 +1372,7 @@
             "proba_favori": 57
           },
           "analyse": "⚡ Newcastle favori (57%) • 🔥 Newcastle : DVVDN (2 victoires) • 💪 Nottingham : NNVDN (1 victoires) • ✅ Score : 2-2",
-          "meteo": "🌡️ 3°C légère pluie",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1405,7 +1405,7 @@
             "proba_favori": 53
           },
           "analyse": "⚖️ Très serré entre Man United et Sunderland • 🔥 Man United : NDDVV (2 victoires) • 💪 Sunderland : VNNVD (2 victoires) • ✅ Score : 2-0",
-          "meteo": "🌡️ 3°C légère pluie",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1438,7 +1438,7 @@
             "proba_favori": 52
           },
           "analyse": "⚖️ Très serré entre Crystal Palace et Bournemouth • 🔥 Crystal Palace : NVNND (1 victoires) • ✅ Score : 0-2",
-          "meteo": "🌡️ 3°C légère pluie",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1463,15 +1463,15 @@
             "matchs": 0
           },
           "oracle": {
-            "proba_dom": 49,
+            "proba_dom": 50,
             "proba_nul": 5,
-            "proba_ext": 51,
+            "proba_ext": 50,
             "signal": "RISQUÉ",
             "favori": "Liverpool",
-            "proba_favori": 51
+            "proba_favori": 50
           },
           "analyse": "⚖️ Très serré entre Aston Villa et Liverpool • ✅ Score : 2-5",
-          "meteo": "🌡️ 3°C légère pluie",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1504,7 +1504,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Chelsea largement favori (61%) • ✅ Score : 0-4",
-          "meteo": "🌡️ 3°C légère pluie",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1529,15 +1529,15 @@
             "matchs": 0
           },
           "oracle": {
-            "proba_dom": 60,
+            "proba_dom": 61,
             "proba_nul": 5,
-            "proba_ext": 40,
-            "signal": "MOYEN",
+            "proba_ext": 39,
+            "signal": "FORT",
             "favori": "Leeds United",
-            "proba_favori": 60
+            "proba_favori": 61
           },
-          "analyse": "⚡ Leeds United favori (60%)",
-          "meteo": "🌡️ 3°C légère pluie",
+          "analyse": "🎯 Leeds United largement favori (61%)",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-01"
         },
@@ -1570,7 +1570,7 @@
             "proba_favori": 53
           },
           "analyse": "⚖️ Très serré entre Brighton Hove et Man United • 💪 Man United : NDDVV (2 victoires)",
-          "meteo": "🌡️ 3°C légère pluie",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-02"
         },
@@ -1603,7 +1603,7 @@
             "proba_favori": 56
           },
           "analyse": "⚡ Brentford favori (56%) • 💪 Crystal Palace : NVNND (1 victoires)",
-          "meteo": "🌡️ 3°C légère pluie",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-02"
         },
@@ -1636,7 +1636,7 @@
             "proba_favori": 70
           },
           "analyse": "🎯 Arsenal largement favori (70%)",
-          "meteo": "🌡️ 3°C légère pluie",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-02"
         },
@@ -1669,7 +1669,7 @@
             "proba_favori": 57
           },
           "analyse": "⚡ Sunderland favori (57%) • 🔥 Sunderland : VNNVD (2 victoires)",
-          "meteo": "🌡️ 3°C légère pluie",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-02"
         },
@@ -1702,7 +1702,7 @@
             "proba_favori": 64
           },
           "analyse": "🎯 Liverpool largement favori (64%)",
-          "meteo": "🌡️ 3°C légère pluie",
+          "meteo": "🌡️ 2°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-02"
         }
@@ -1712,7 +1712,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 3°C couvert",
+      "meteo": "🌡️ 10°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1721,7 +1721,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 10°C ciel dégagé",
+      "meteo": "🌡️ 7°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1730,7 +1730,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 9°C forte pluie",
+      "meteo": "🌡️ 4°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1739,7 +1739,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 3°C légère pluie",
+      "meteo": "🌡️ 2°C peu nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
