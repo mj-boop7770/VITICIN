@@ -1,18 +1,18 @@
 {
-  "mise_a_jour": "2027-01-01T23:04:23Z",
+  "mise_a_jour": "2027-01-02T12:51:28Z",
   "news_globales": [
+    {
+      "titre": "Ils ont fait 2026 - Rêve brisé des Red Lions : le jour où le stade de Wavre s’est éteint",
+      "description": "À cause d’un partage face à l’Espagne, les Belges ont été éliminés de la course pour les demi-finales de leur Coupe du monde. ...",
+      "source": "dh.be",
+      "url": "https://www.dhnet.be/sports/omnisports/hockey/2027/01/01/ils-ont-fait-2026-reve-brise-des-red-lions-le-jour-ou-le-stade-de-wavre-sest-eteint-JAEI3SVHTBFN5BIYJO2VCDRZLY/",
+      "date": "2027-01-01"
+    },
     {
       "titre": "”L’ambiance est digne d’un stade de foot” : pourquoi le cyclo-cross séduit de plus en plus de spectateurs wallons",
       "description": "Véritable religion en Flandre, le cyclocross prend de l’importance au sud du pays. De nombreux francophones iront ce mercredi encourager les coureurs à Diegem, en périphérie bruxelloise. ...",
       "source": "dh.be",
       "url": "https://www.dhnet.be/actu/belgique/2026/12/30/lambiance-est-digne-dun-stade-de-foot-pourquoi-le-cyclo-cross-seduit-de-plus-en-plus-de-spectateurs-wallons-56HFQSVXQFHBRF374BFTMBWIKQ/",
-      "date": "2026-12-30"
-    },
-    {
-      "titre": "« Il m’est désormais difficile de suivre » : il avait battu l’IA d’OpenAI en 2025, ce champion de code raconte comment elle l’a dépassé",
-      "description": "En juillet 2025, le Polonais Przemysław Dębiak était le seul humain à finir devant l'IA d'OpenAI lors de la finale mondiale d'AtCoder. Fin décembre 2026, il a raconté sur X son année face à l'IA générative : la défaite des humains qu'il a commentée en direct,…",
-      "source": "Numerama",
-      "url": "https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html",
       "date": "2026-12-30"
     }
   ],

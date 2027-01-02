@@ -1,18 +1,18 @@
 {
-  "mise_a_jour": "2027-01-01T23:04:23Z",
+  "mise_a_jour": "2027-01-02T12:51:28Z",
   "news_globales": [
+    {
+      "titre": "Ils ont fait 2026 - Rêve brisé des Red Lions : le jour où le stade de Wavre s’est éteint",
+      "description": "À cause d’un partage face à l’Espagne, les Belges ont été éliminés de la course pour les demi-finales de leur Coupe du monde. ...",
+      "source": "dh.be",
+      "url": "https://www.dhnet.be/sports/omnisports/hockey/2027/01/01/ils-ont-fait-2026-reve-brise-des-red-lions-le-jour-ou-le-stade-de-wavre-sest-eteint-JAEI3SVHTBFN5BIYJO2VCDRZLY/",
+      "date": "2027-01-01"
+    },
     {
       "titre": "”L’ambiance est digne d’un stade de foot” : pourquoi le cyclo-cross séduit de plus en plus de spectateurs wallons",
       "description": "Véritable religion en Flandre, le cyclocross prend de l’importance au sud du pays. De nombreux francophones iront ce mercredi encourager les coureurs à Diegem, en périphérie bruxelloise. ...",
       "source": "dh.be",
       "url": "https://www.dhnet.be/actu/belgique/2026/12/30/lambiance-est-digne-dun-stade-de-foot-pourquoi-le-cyclo-cross-seduit-de-plus-en-plus-de-spectateurs-wallons-56HFQSVXQFHBRF374BFTMBWIKQ/",
-      "date": "2026-12-30"
-    },
-    {
-      "titre": "« Il m’est désormais difficile de suivre » : il avait battu l’IA d’OpenAI en 2025, ce champion de code raconte comment elle l’a dépassé",
-      "description": "En juillet 2025, le Polonais Przemysław Dębiak était le seul humain à finir devant l'IA d'OpenAI lors de la finale mondiale d'AtCoder. Fin décembre 2026, il a raconté sur X son année face à l'IA générative : la défaite des humains qu'il a commentée en direct,…",
-      "source": "Numerama",
-      "url": "https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html",
       "date": "2026-12-30"
     }
   ],
@@ -20,7 +20,7 @@
     {
       "code": "WC",
       "nom": "Coupe du Monde 2026",
-      "meteo": "🌡️ 5°C couvert",
+      "meteo": "🌡️ 2°C couvert",
       "classement": [
         {
           "pos": 1,
@@ -835,7 +835,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Argentina et Switzerland • ✅ Score : 3-1",
-          "meteo": "🌡️ 5°C couvert",
+          "meteo": "🌡️ 2°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-12"
         },
@@ -868,7 +868,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et Spain • ✅ Score : 0-2",
-          "meteo": "🌡️ 5°C couvert",
+          "meteo": "🌡️ 2°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-14"
         },
@@ -901,7 +901,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre England et Argentina • ✅ Score : 1-2",
-          "meteo": "🌡️ 5°C couvert",
+          "meteo": "🌡️ 2°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-15"
         },
@@ -934,7 +934,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre France et England • ✅ Score : 4-6",
-          "meteo": "🌡️ 5°C couvert",
+          "meteo": "🌡️ 2°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-18"
         },
@@ -967,7 +967,7 @@
             "proba_favori": 51
           },
           "analyse": "⚖️ Très serré entre Spain et Argentina • ✅ Score : 1-0",
-          "meteo": "🌡️ 5°C couvert",
+          "meteo": "🌡️ 2°C couvert",
           "ligue": "Coupe du Monde 2026",
           "date": "2026-07-19"
         }
@@ -977,7 +977,7 @@
     {
       "code": "PL",
       "nom": "Premier League",
-      "meteo": "🌡️ 2°C peu nuageux",
+      "meteo": "🌡️ 5°C peu nuageux",
       "classement": [
         {
           "pos": 1,
@@ -996,6 +996,21 @@
         },
         {
           "pos": 2,
+          "equipe": "Brighton Hove",
+          "team_id": 397,
+          "pts": 37,
+          "j": 19,
+          "g": 11,
+          "n": 4,
+          "p": 4,
+          "bp": 38,
+          "bc": 12,
+          "groupe": "Matchday",
+          "elim": false,
+          "msg_elim": ""
+        },
+        {
+          "pos": 3,
           "equipe": "Man City",
           "team_id": 65,
           "pts": 35,
@@ -1005,21 +1020,6 @@
           "p": 3,
           "bp": 34,
           "bc": 22,
-          "groupe": "Matchday",
-          "elim": false,
-          "msg_elim": ""
-        },
-        {
-          "pos": 3,
-          "equipe": "Brighton Hove",
-          "team_id": 397,
-          "pts": 34,
-          "j": 18,
-          "g": 10,
-          "n": 4,
-          "p": 4,
-          "bp": 37,
-          "bc": 12,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
@@ -1194,12 +1194,12 @@
           "equipe": "Man United",
           "team_id": 66,
           "pts": 17,
-          "j": 18,
+          "j": 19,
           "g": 4,
           "n": 5,
-          "p": 9,
+          "p": 10,
           "bp": 25,
-          "bc": 35,
+          "bc": 36,
           "groupe": "Matchday",
           "elim": true,
           "msg_elim": "Mathématiquement éliminé"
@@ -1344,37 +1344,37 @@
       ],
       "matchs": [
         {
-          "id": 560715,
-          "domicile": "Newcastle",
-          "exterieur": "Nottingham",
-          "heure": "2026-12-30T19:30:00Z",
-          "score": "2-2",
-          "statut": "FINISHED",
+          "id": 560730,
+          "domicile": "Brighton Hove",
+          "exterieur": "Man United",
+          "heure": "2027-01-02T12:30:00Z",
+          "score": "1-0",
+          "statut": "IN_PLAY",
           "groupe": "",
           "stats_dom": {
-            "forme": "DVVDN",
-            "buts_pour": 10,
-            "buts_contre": 6,
+            "forme": "NVVVN",
+            "buts_pour": 11,
+            "buts_contre": 2,
             "matchs": 5
           },
           "stats_ext": {
-            "forme": "NNVDN",
-            "buts_pour": 6,
-            "buts_contre": 7,
+            "forme": "NDDVV",
+            "buts_pour": 8,
+            "buts_contre": 6,
             "matchs": 5
           },
           "oracle": {
-            "proba_dom": 57,
+            "proba_dom": 63,
             "proba_nul": 5,
-            "proba_ext": 43,
-            "signal": "MOYEN",
-            "favori": "Newcastle",
-            "proba_favori": 57
+            "proba_ext": 37,
+            "signal": "FORT",
+            "favori": "Brighton Hove",
+            "proba_favori": 63
           },
-          "analyse": "⚡ Newcastle favori (57%) • 🔥 Newcastle : DVVDN (2 victoires) • 💪 Nottingham : NNVDN (1 victoires) • ✅ Score : 2-2",
-          "meteo": "🌡️ 2°C peu nuageux",
+          "analyse": "🎯 Brighton Hove largement favori (63%) • 🔥 Brighton Hove : NVVVN (3 victoires) • 💪 Man United : NDDVV (2 victoires)",
+          "meteo": "🌡️ 5°C peu nuageux",
           "ligue": "Premier League",
-          "date": "2026-12-30"
+          "date": "2027-01-02"
         },
         {
           "id": 560717,
@@ -1405,7 +1405,7 @@
             "proba_favori": 53
           },
           "analyse": "⚖️ Très serré entre Man United et Sunderland • 🔥 Man United : NDDVV (2 victoires) • 💪 Sunderland : VNNVD (2 victoires) • ✅ Score : 2-0",
-          "meteo": "🌡️ 2°C peu nuageux",
+          "meteo": "🌡️ 5°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1424,21 +1424,21 @@
             "matchs": 5
           },
           "stats_ext": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
+            "forme": "DDNDV",
+            "buts_pour": 4,
+            "buts_contre": 8,
+            "matchs": 5
           },
           "oracle": {
-            "proba_dom": 52,
+            "proba_dom": 48,
             "proba_nul": 5,
-            "proba_ext": 48,
+            "proba_ext": 52,
             "signal": "RISQUÉ",
-            "favori": "Crystal Palace",
+            "favori": "Bournemouth",
             "proba_favori": 52
           },
-          "analyse": "⚖️ Très serré entre Crystal Palace et Bournemouth • 🔥 Crystal Palace : NVNND (1 victoires) • ✅ Score : 0-2",
-          "meteo": "🌡️ 2°C peu nuageux",
+          "analyse": "⚖️ Très serré entre Crystal Palace et Bournemouth • 🔥 Crystal Palace : NVNND (1 victoires) • 💪 Bournemouth : DDNDV (1 victoires) • ✅ Score : 0-2",
+          "meteo": "🌡️ 5°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1471,7 +1471,7 @@
             "proba_favori": 50
           },
           "analyse": "⚖️ Très serré entre Aston Villa et Liverpool • ✅ Score : 2-5",
-          "meteo": "🌡️ 2°C peu nuageux",
+          "meteo": "🌡️ 5°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1504,7 +1504,7 @@
             "proba_favori": 61
           },
           "analyse": "🎯 Chelsea largement favori (61%) • ✅ Score : 0-4",
-          "meteo": "🌡️ 2°C peu nuageux",
+          "meteo": "🌡️ 5°C peu nuageux",
           "ligue": "Premier League",
           "date": "2026-12-30"
         },
@@ -1513,8 +1513,8 @@
           "domicile": "Leeds United",
           "exterieur": "Everton",
           "heure": "2027-01-01T20:00:00Z",
-          "score": "VS",
-          "statut": "TIMED",
+          "score": "3-1",
+          "statut": "FINISHED",
           "groupe": "",
           "stats_dom": {
             "forme": "",
@@ -1536,43 +1536,10 @@
             "favori": "Leeds United",
             "proba_favori": 61
           },
-          "analyse": "🎯 Leeds United largement favori (61%)",
-          "meteo": "🌡️ 2°C peu nuageux",
+          "analyse": "🎯 Leeds United largement favori (61%) • ✅ Score : 3-1",
+          "meteo": "🌡️ 5°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-01"
-        },
-        {
-          "id": 560730,
-          "domicile": "Brighton Hove",
-          "exterieur": "Man United",
-          "heure": "2027-01-02T12:30:00Z",
-          "score": "VS",
-          "statut": "TIMED",
-          "groupe": "",
-          "stats_dom": {
-            "forme": "",
-            "buts_pour": 0,
-            "buts_contre": 0,
-            "matchs": 0
-          },
-          "stats_ext": {
-            "forme": "NDDVV",
-            "buts_pour": 8,
-            "buts_contre": 6,
-            "matchs": 5
-          },
-          "oracle": {
-            "proba_dom": 53,
-            "proba_nul": 5,
-            "proba_ext": 47,
-            "signal": "RISQUÉ",
-            "favori": "Brighton Hove",
-            "proba_favori": 53
-          },
-          "analyse": "⚖️ Très serré entre Brighton Hove et Man United • 💪 Man United : NDDVV (2 victoires)",
-          "meteo": "🌡️ 2°C peu nuageux",
-          "ligue": "Premier League",
-          "date": "2027-01-02"
         },
         {
           "id": 560723,
@@ -1603,7 +1570,7 @@
             "proba_favori": 56
           },
           "analyse": "⚡ Brentford favori (56%) • 💪 Crystal Palace : NVNND (1 victoires)",
-          "meteo": "🌡️ 2°C peu nuageux",
+          "meteo": "🌡️ 5°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-02"
         },
@@ -1636,7 +1603,7 @@
             "proba_favori": 70
           },
           "analyse": "🎯 Arsenal largement favori (70%)",
-          "meteo": "🌡️ 2°C peu nuageux",
+          "meteo": "🌡️ 5°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-02"
         },
@@ -1669,7 +1636,7 @@
             "proba_favori": 57
           },
           "analyse": "⚡ Sunderland favori (57%) • 🔥 Sunderland : VNNVD (2 victoires)",
-          "meteo": "🌡️ 2°C peu nuageux",
+          "meteo": "🌡️ 5°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-02"
         },
@@ -1702,7 +1669,73 @@
             "proba_favori": 64
           },
           "analyse": "🎯 Liverpool largement favori (64%)",
-          "meteo": "🌡️ 2°C peu nuageux",
+          "meteo": "🌡️ 5°C peu nuageux",
+          "ligue": "Premier League",
+          "date": "2027-01-02"
+        },
+        {
+          "id": 560729,
+          "domicile": "Nottingham",
+          "exterieur": "Fulham",
+          "heure": "2027-01-02T15:00:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 59,
+            "proba_nul": 5,
+            "proba_ext": 41,
+            "signal": "MOYEN",
+            "favori": "Nottingham",
+            "proba_favori": 59
+          },
+          "analyse": "⚡ Nottingham favori (59%)",
+          "meteo": "🌡️ 5°C peu nuageux",
+          "ligue": "Premier League",
+          "date": "2027-01-02"
+        },
+        {
+          "id": 560722,
+          "domicile": "Bournemouth",
+          "exterieur": "Aston Villa",
+          "heure": "2027-01-02T17:30:00Z",
+          "score": "VS",
+          "statut": "TIMED",
+          "groupe": "",
+          "stats_dom": {
+            "forme": "DDNDV",
+            "buts_pour": 4,
+            "buts_contre": 8,
+            "matchs": 5
+          },
+          "stats_ext": {
+            "forme": "",
+            "buts_pour": 0,
+            "buts_contre": 0,
+            "matchs": 0
+          },
+          "oracle": {
+            "proba_dom": 54,
+            "proba_nul": 5,
+            "proba_ext": 46,
+            "signal": "RISQUÉ",
+            "favori": "Bournemouth",
+            "proba_favori": 54
+          },
+          "analyse": "⚖️ Très serré entre Bournemouth et Aston Villa • 🔥 Bournemouth : DDNDV (1 victoires)",
+          "meteo": "🌡️ 5°C peu nuageux",
           "ligue": "Premier League",
           "date": "2027-01-02"
         }
@@ -1712,7 +1745,7 @@
     {
       "code": "SA",
       "nom": "Série A",
-      "meteo": "🌡️ 10°C couvert",
+      "meteo": "🌡️ 7°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1721,7 +1754,7 @@
     {
       "code": "PD",
       "nom": "La Liga",
-      "meteo": "🌡️ 7°C ciel dégagé",
+      "meteo": "🌡️ 11°C couvert",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1730,7 +1763,7 @@
     {
       "code": "FL1",
       "nom": "Ligue 1",
-      "meteo": "🌡️ 4°C ciel dégagé",
+      "meteo": "🌡️ 7°C ciel dégagé",
       "classement": [],
       "buteurs": [],
       "matchs": [],
@@ -1739,7 +1772,7 @@
     {
       "code": "CL",
       "nom": "Ligue des Champions",
-      "meteo": "🌡️ 2°C peu nuageux",
+      "meteo": "🌡️ 5°C peu nuageux",
       "classement": [],
       "buteurs": [],
       "matchs": [],
